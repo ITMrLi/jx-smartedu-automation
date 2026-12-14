@@ -1,0 +1,114 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html style="--themeColor:#3b70ff;">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no , viewport-fit=cover"
+        name="viewport" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+    <meta name="renderer" content="webkit">
+    <meta name="force-rendering" content="webkit" />
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+    <meta http-equiv="Pragma" content="no-cache" />
+    <meta http-equiv="Expires" content="0" />
+    <!-- <title>学习公社</title> -->
+    <title>学习中心</title>
+    <style>
+    </style>
+    <script src="/p/uc/static/lib/vue.js"></script>
+    <script src="/p/uc/static/lib/vue-router.min.js"></script>
+    <script src="/p/uc/static/lib/vuex.min.js"></script>
+    <script src="/p/uc/static/lib/jquery.min.js"></script>
+    <script src="/p/uc/static/lib/esdk-obs-browserjs-3.21.8.min.js"></script>
+    
+    <script>if (typeof module === 'object') { window.jQuery = window.$ = module.exports; };</script>
+    <script src="/p/uc/static/lib/jquery.ellipsis.js"></script>
+    <script src="/p/uc/static/lib/qrcode.min.js"></script>
+    <link rel="stylesheet" href="/p/uc/static/lib/swiper.min.css">
+    <link rel="stylesheet" href="/p/uc/static/lib/ueditor.iframe.css">
+    <script src="https://wwcdn.weixin.qq.com/node/wework/wwopen/js/wwLogin-1.2.7.js"></script>
+
+    <script src="/p/uc/static/lib/dingding/dingtalk.open.js"></script>
+    <script src="/p/uc/static/lib/dingding/ddlogin.js"></script>
+    <!-- <script src='https://g.alicdn.com/code/npm/@ali/dingtalk-h5-remote-debug/0.1.3/index.js'></script> -->
+
+
+    <script src="/p/uc/static/lib/docmee-ui-sdk-iframe.min.js"></script>
+    
+    <style>
+        #chatBtn span {
+            font-size: 18px;
+            color: #fff;
+        }
+
+        .alert {
+            margin-bottom: 20px;
+            padding: 15px;
+            -webkit-transition: all .4s cubic-bezier(.175, .885, .32, 1);
+            -o-transition: all .4s cubic-bezier(.175, .885, .32, 1);
+            transition: all .4s cubic-bezier(.175, .885, .32, 1);
+            color: #282828;
+            border-radius: 3px;
+            background-color: #f1f1f1;
+            position: absolute;
+            width: 100%;
+            z-index: 10;
+        }
+
+        .alert-danger {
+            color: #e75033;
+            background-color: #ffe5e0;
+        }
+        body {
+            overflow-y: auto;
+            min-width: 1200px;
+        }
+    </style>
+    <!---行为验证码--->
+    <link rel="stylesheet" href="/p/uc/static/lib/captcha/sliderCaptcha.min.1.0.3.css">
+    <link rel="stylesheet" href="/p/uc/static/lib/font-awesome/css/font-awesome.css">
+    <script src="/p/uc/static/lib/captcha/sliderCaptcha.min.1.0.3.js"></script>
+    <script src="https://wwcdn.weixin.qq.com/node/open/js/wecom-jssdk-2.3.3.js"></script>
+    <script src="https://cdn1.100cdw.com.cn/common/sso-client-1.0.8.js"></script>
+<link rel="preload" href="/p/uc/static/js/home/manifest.3ee77b93.js" as="script"><link rel="preload" href="/p/uc/static/js/home/vendor.b34681c9.js" as="script"><link rel="preload" href="/p/uc/static/js/home/home.72530e1e.js" as="script"><link rel="preload" href="/p/uc/static/css/home.68e082c9d46d0f069e2342c9c4bc7c79.css" as="style"><link rel="preload" href="/p/uc/static/js/16-a344a8ad.js" as="script"><link rel="preload" href="/p/uc/static/js/15-d8db634e.js" as="script"><link rel="stylesheet" href="/p/uc/static/css/home.68e082c9d46d0f069e2342c9c4bc7c79.css"></head>
+<script>
+    window.appPath = '/p/uc';
+</script>
+
+<body class="">
+    <!-- <blockquote id="studyArchives-header" style="margin: 0;padding: 0;overflow: hidden;display: none;">
+        <script src="https://www.ttcdw.cn/p/study/u/header-bar.js"></script>
+    </blockquote > -->
+    <!-- [if lt IE 10]>
+        <script>
+            var divEl = document.createElement("div");
+            divEl.className = "alert alert-danger";
+            divEl.innerHTML = "您正在使用低版本浏览器，为了给您更好的用户体验，我们建议您";
+            var aEl = document.createElement("a");
+            aEl.innerHTML = "升级浏览器";
+            aEl.setAttribute("href","https://browsehappy.osfipin.com");
+            divEl.appendChild(aEl);
+            document.body.appendChild(divEl);
+        </script>
+    <![endif]-->
+    <div id="app">
+        <div id="app" data-server-rendered="true"><div class="container el-row" data-v-97b925de><div class="header-container" data-v-1d1cb9ce data-v-97b925de><div class="g-header" data-v-6683cc6a data-v-1d1cb9ce><div class="g-header-bar" data-v-6683cc6a><div class="g-hd-top-person" data-v-6683cc6a><a href="javaScript:;" target="_blank" data-v-6683cc6a>登录</a> <a href="javaScript:;" target="_blank" data-v-6683cc6a>注册</a></div> <div class="g-hd-top-nav" data-v-6683cc6a><a href="/p/uc/home" target="_blank" data-v-6683cc6a>
+				个人学习中心
+			</a> <a href="https://org.ttcdw.cn/admin/manage/center" target="_blank" data-v-6683cc6a>
+				管理工作台
+			</a> <a href="/p/uc/helpCenter" target="_blank" data-v-6683cc6a>帮助中心</a></div></div> <div data-v-6683cc6a></div> <div class="el-dialog__wrapper" style="display:none;" data-v-6683cc6a><div role="dialog" aria-modal="true" aria-label="提示" class="el-dialog el-dialog--center sso-checkout-dialog" style="margin-top:15vh;width:600px;"><div class="el-dialog__header"><div class="dialog-title" data-v-6683cc6a><h3 data-v-6683cc6a>提示</h3> <i class="iconfont icon-guanbi" data-v-6683cc6a></i></div><!----></div><!----><div class="el-dialog__footer"><div class="dialog-footer" data-v-6683cc6a><button class="confirm" data-v-6683cc6a>确定</button></div></div></div></div></div> <div class="header el-col el-col-24" data-v-1d1cb9ce><div class="wrapper" data-v-1d1cb9ce><div class="content" data-v-1d1cb9ce><div class="project-name" data-v-1d1cb9ce>
+                    
+                </div> <div class="info-content" data-v-1d1cb9ce><div class="class-name" data-v-1d1cb9ce>
+                        
+                    </div> <div data-v-1d1cb9ce>
+                        项目时间：
+                        -- 至--
+                    </div></div></div> <div class="tab_content" data-v-1d1cb9ce><!----></div></div></div> <div class="menu" data-v-1d1cb9ce></div> <div class="el-dialog__wrapper" style="display:none;" data-v-044cf340 data-v-1d1cb9ce><div role="dialog" aria-modal="true" aria-label="dialog" class="el-dialog prject-attendance-dialog" style="margin-top:15vh;width:375px;"><div class="el-dialog__header"><span class="el-dialog__title"></span><!----></div><!----><!----></div></div></div> <div class="main-content" data-v-521aa9c6 data-v-97b925de><div class="live-notyet" data-v-763ca7fc data-v-521aa9c6><div class="nodata_bg_img" data-v-763ca7fc><img src="/p/uc/static/img/empty_bg.ebf669a.png" data-v-763ca7fc> <p class="notyet-text" data-v-763ca7fc>暂无配置考核阶段</p></div></div> <!----></div> <div data-v-97b925de><!----></div> <div data-v-97b925de><!----></div> <div data-v-97b925de><!----></div></div></div><script>window.__INITIAL_STATE__={"commonStore":{"fileServer":"https:\u002F\u002Fwww.ttcdw.com.cn\u002Fstorage","defaultImgs":{"video":"group1\u002FM00\u002F00\u002F50\u002FCgAAe1s9s26AP53mAAAfdt9vQU4763.png","studio":"group1\u002FM00\u002F04\u002F26\u002FCgAA3l683WOASo1kAAAZpwfwU1I410.png","studio1":"group1\u002FM00\u002F04\u002F26\u002FCgAA3l683dOAAdHTAAAaud7x-P0653.png","active":"group1\u002FM00\u002F00\u002F50\u002FCgAA3ls9siaAK9UVAAAZS5wK7HI269.png","big":"group1\u002FM00\u002F04\u002F28\u002FCgAAe1683YaAULRBAABNSQodyYg268.png","ins":"group1\u002FM00\u002F00\u002F50\u002FCgAA3ls9sqCAU9LyAAAZ4Oqhdco428.png","live":"group1\u002FM00\u002F00\u002F50\u002FCgAAe1s9sqKAOKDRAAAdqmUGwmw070.png","project":"group1\u002FM00\u002F00\u002F50\u002FCgAA3ls9swqAEOgJAAAZTLH-1L8483.png","small":"group1\u002FM00\u002F00\u002F50\u002FCgAAe1s9sw2AawgaAAAa1qy03g8671.png","palImage":"group1\u002FM00\u002F04\u002F26\u002FCgAA3l6823-AHPlKAAAWYPXw-9A396.png","expert":"group1\u002FM00\u002F04\u002F26\u002FCgAA3l682_-AS0rjAAAJhEfS3N4445.png","student":"group1\u002FM00\u002F04\u002F26\u002FCgAA3l683DOACxBvAAAIQhO_VXk370.png","squreImage":"group1\u002FM00\u002F04\u002F28\u002FCgAAe1683F2ABYMKAAAYzXcDPHo662.png","mStudio":"group1\u002FM00\u002F04\u002F26\u002FCgAA3l683IWAXM5vAAAPzgVYUyQ796.png","mSmall":"group1\u002FM00\u002F04\u002F28\u002FCgAAe1683M6ALgZzAAAa1qy03g8658.png","mPalList":"group1\u002FM00\u002F04\u002F26\u002FCgAA3l683QWAKDH0AAAn32nUlVo923.png","mPalStyle":"group1\u002FM00\u002F04\u002F28\u002FCgAAe1683S6AKdYYAAA-JSmhyM0453.png","userinfo":"group1\u002FM00\u002F08\u002F61\u002FCgAAe2AP04uAJXf0AAAKdmzzeG4304.png","oneInchPhoto":"group1\u002FM00\u002F08\u002F88\u002FCgoAGGNAz12AK1eVAAAphuwHa8o371.png"},"captchaServer":{"host":"https:\u002F\u002Fsupport.grtcloud.net"},"onlinePreviewServer":{"host":"https:\u002F\u002Fapaas.grtcloud.net\u002Fpreview"},"hwObsBucket":{"bucket":"ttcdw-business","host":"https:\u002F\u002Fbusiness.grtcloud.net","uploadType":1},"cmsWjParams":{"classid":"B1698BC9B9C81AE1C52D3AB3B8F901CF","flag":"d2ViX2FwcF9jbXNfbmV3cw=="},"helpCenter":{"host":"https:\u002F\u002Fwww.ttcdw.cn\u002Fh\u002Fhelps\u002F"},"commonServer":{"host":"https:\u002F\u002Fwww.ttcdw.com.cn"},"aiLogoServer":{"host":"https:\u002F\u002Faitool.ttcdw.cn"},"supportServer":{"host":"https:\u002F\u002Fwww.ttcdw.com.cn\u002Fsupports"},"cdnServer":{"host":"https:\u002F\u002Fcdn1.100cdw.com.cn"},"h5Server":{"host":"https:\u002F\u002Fwww.ttcdw.cn\u002Fm"},"pxglServer":{"domain":"pxgl","port":"","host":"https:\u002F\u002Fpxgl.ttcdw.cn"},"bjEducation":{"orgId":["622293883621437440","707357999994187776","706364230069665792"],"indexUrl":"https:\u002F\u002Fbjjyxy.ttcdw.cn\u002Fh\u002Fhome\u002F","noticeId":"638519188183257088","projectId":["622297127378276352"],"selId":["493548490384379905","622292745362677761","707357533484683265","706362367109677057"]},"orgServer":{"domain":"org","port":"","host":"https:\u002F\u002Forg.ttcdw.cn"},"studyServer":{"domain":"www","path":"\u002Fp\u002Fstudy","port":"","host":"https:\u002F\u002Fwww.ttcdw.cn\u002Fp\u002Fstudy"},"ucCenterServer":{"domain":"www","path":"\u002Fp\u002Fuc","port":"","host":"https:\u002F\u002Fwww.ttcdw.cn\u002Fp\u002Fuc"},"payServer":{"domain":"www","path":"\u002Fp\u002Fpay","port":"","host":"https:\u002F\u002Fwww.ttcdw.cn\u002Fp\u002Fpay"},"panServer":{"domain":"www","path":"\u002Fp\u002Fpan","port":"","host":"https:\u002F\u002Fwww.ttcdw.cn\u002Fp\u002Fpan"},"spaceServer":{"domain":"www","path":"\u002Fp\u002Fi","port":"","host":"https:\u002F\u002Fwww.ttcdw.cn\u002Fp\u002Fi"},"courseServer":{"domain":"www","path":"\u002Fp\u002Fcourse","port":"","host":"https:\u002F\u002Fwww.ttcdw.cn\u002Fp\u002Fcourse"},"uExamServer":{"domain":"www","path":"\u002Fp\u002FuExam","port":"","host":"https:\u002F\u002Fwww.ttcdw.cn\u002Fp\u002FuExam"},"activeLinkId":1,"captchaToken":"","checkoutVisible":false,"platformInfo":{"platform":{"id":"13145854983311","name":"学习公社","createTime":1458576000000,"state":"0","delFlag":"0","forshort":"学习公社","twoDomainName":"http:\u002F\u002Fwww.ttcdw.com","domainName":"https:\u002F\u002Fwww.ttcdw.cn","userName":null,"footer":"","logoImage":"https:\u002F\u002Fwww.ttcdw.com.cn\u002Fstorage\u002Fgroup1\u002FM00\u002F00\u002FB2\u002FCgAAe1yBu_6AajFHAAAa0Ha_vMU175.jpg","logoState":1,"orgUrl":"https:\u002F\u002Forg.ttcdw.cn","passportUrl":"https:\u002F\u002Fwww.ttcdw.cn\u002Fp\u002Fuc","domainPostfix":"ttcdw.cn","applyInstitueUrl":"https:\u002F\u002Fwww.ttcdw.cn\u002Fh\u002Fother\u002F2018-01-03\u002F3293.html","applyCommunityUrl":"https:\u002F\u002Fwww.ttcdw.cn\u002Fh\u002Fother\u002F2018-01-03\u002F3294.html","helpUrl":"-1","courseSearchUrl":"-1","courseAssistantUrl":"https:\u002F\u002Fdownload1.100cdw.com.cn\u002F职教平台课件助手v.1.0.4.msi","userProtocolUrl":"https:\u002F\u002Fwww.tcc.edu.cn\u002Fh\u002Fother\u002F2019-04-12\u002F3343.html","userProtocolState":0,"sourceId":"1","appQr":"group1\u002FM00\u002F08\u002F68\u002FCgAAe2AbRqKAA_DYAAAaVWBwFvY052.png"}},"thirdLogin":"https:\u002F\u002Fstudy.enaea.edu.cn\u002FthirdPlatform\u002FtoAuthorization","captchaId":"d0752a0a-11ae-11eb-9273-e41f13671c48","loginUserInfo":{"memInfoVo":{"id":"1056740882255810560","name":"jx_3536000056000022406","password":"","createTime":1764130201000,"updateTime":1797082279000,"state":"0","email":null,"mobile":"15079999513","emailState":"1","realName":"谢爱娟","nickname":"谢爱娟","sex":"1","birthday":null,"delFlag":"0","platformId":"13145854983311","nation":null,"idCard":"36031219870924154X","age":null,"thirdUserId":"3536000056000022406","thirdPlatformCode":"jx","logoImage":"group1\u002FM00\u002F1B\u002F9C\u002FCgoAGGX36QOAFM2jAAAJhE9KbY4115.png","mobileState":"2","lastLoginTime":1765617439000,"activeState":1,"activeTime":1764130202000,"attestState":0,"weChatState":0,"expireTime":null,"appType":null,"systemType":1,"sourceId":null,"sourceName":null,"accessUrl":null,"resourcesType":null,"resourcesId":null,"resourcesName":null,"registWay":null,"registEntry":8,"bindVxFlag":false,"thirdId":null,"bindQyWechatFlag":false,"qyWechatThirdId":null,"registSource":null,"registSourceInfo":null,"accountType":null,"mainAccountId":null,"rName":"谢爱娟"}},"ctx":"\u002Fp\u002Fuc","appPath":"\u002Fp\u002Fuc","loginUserUnitsLst":[],"unReadMsgCount":0,"projectInfo":{},"thirdPageParams":null,"studentOrgConfig":{"id":null,"orgId":"1048741401845014528","type":1,"functions":"{&quot;mobile_login&quot;:0,&quot;account_login&quot;:0,&quot;organization_flag_login&quot;:0,&quot;user_registry&quot;:0,&quot;wechat_login&quot;:1}","backColor":null,"imgUrl":null,"createTime":null,"updateTime":null,"publishState":null,"publishTime":null,"publishFunctions":"{&quot;mobile_login&quot;:0,&quot;account_login&quot;:0,&quot;organization_flag_login&quot;:0,&quot;user_registry&quot;:0,&quot;wechat_login&quot;:1}","publishBackColor":null,"publishImgUrl":null},"currentCodeType":0,"TenantId":"100","wechatServer":"https:\u002F\u002Fwx.grtcloud.net"},"myClassroom":{"currentSegmentInfo":{},"currentAssessItem":{},"projectInfo":{},"studyTimeInner":true,"nowTime":"","projectConfig":{},"is_project_study_page":false},"route":{"path":"\u002FmyClassroom\u002F1135037506901745664\u002Fcenter\u002F1135037696369778688","hash":"","query":{"orgId":"1048741401845014528"},"params":{"projectId":"1135037506901745664","classId":"1135037696369778688"},"fullPath":"\u002FmyClassroom\u002F1135037506901745664\u002Fcenter\u002F1135037696369778688?orgId=1048741401845014528","meta":{},"from":{"name":null,"path":"\u002F","hash":"","query":{},"params":{},"fullPath":"\u002F","meta":{}}}}</script><script src="/p/uc/static/js/home/manifest.3ee77b93.js" defer></script><script src="/p/uc/static/js/16-a344a8ad.js" defer></script><script src="/p/uc/static/js/15-d8db634e.js" defer></script><script src="/p/uc/static/js/home/vendor.b34681c9.js" defer></script><script src="/p/uc/static/js/home/home.72530e1e.js" defer></script>
+    </div>
+    
+</body>
+
+</html>
+<style>
+
+</style>

@@ -1,0 +1,1068 @@
+curl --url ^"https://www.ttcdw.cn/p/uc/services/member/project/memberCourse/optional/category/list?projectId=1135037506901745664^&itemId=1188277400846123008^&segmentId=1188277400648990720^" ^
+  -H ^"accept: */*^" ^
+  -H ^"accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6^" ^
+  -H ^"cache-control: no-cache^" ^
+  -b ^"CNZZDATA1273209267=484857893-1794884884-^%^7C1794884884; passport=https://www.ttcdw.cn/p/passport; acw_tc=0898640617971525489877877e6cffad6d4dd71472b71284f225b071aecdbb; u-lastLoginTime=1797154086987; u-activeState=1; u-mobileState=2; u-mobile=15079999513; u-preLoginTime=1797153817338; u-token=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-token-legacy=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-id=1056740882255810560; u-account=jx_3536000056000022406; ufo-urn=anhfMzUzNjAwMDA1NjAwMDAyMjQwNg==; ufo-un=6LCi54ix5aif; ufo-id=1056740882255810560; u-name=jx_3536000056000022406; ufo-nk=6LCi54ix5aif^" ^
+  -H ^"pragma: no-cache^" ^
+  -H ^"priority: u=1, i^" ^
+  -H ^"referer: https://www.ttcdw.cn/p/uc/myClassroom/1135037506901745664/center/1135037696369778688?orgId=1048741401845014528^" ^
+  -H ^"sec-ch-ua: ^\^"Microsoft Edge^\^";v=^\^"159^\^", ^\^"Not/A^)Brand^\^";v=^\^"8^\^", ^\^"Chromium^\^";v=^\^"159^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^" ^
+  -H ^"sec-fetch-dest: empty^" ^
+  -H ^"sec-fetch-mode: cors^" ^
+  -H ^"sec-fetch-site: same-origin^" ^
+  -H ^"user-agent: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0^" &
+curl --url ^"https://www.ttcdw.cn/p/uc/services/member/project/memberCourse/optional/course/list?pageSize=10^&pageNum=1^&itemId=1188277400846123008^&segmentId=1188277400648990720^&projectId=1135037506901745664^&types=-1^" ^
+  -H ^"accept: */*^" ^
+  -H ^"accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6^" ^
+  -H ^"cache-control: no-cache^" ^
+  -b ^"CNZZDATA1273209267=484857893-1794884884-^%^7C1794884884; passport=https://www.ttcdw.cn/p/passport; acw_tc=0898640617971525489877877e6cffad6d4dd71472b71284f225b071aecdbb; u-lastLoginTime=1797154086987; u-activeState=1; u-mobileState=2; u-mobile=15079999513; u-preLoginTime=1797153817338; u-token=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-token-legacy=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-id=1056740882255810560; u-account=jx_3536000056000022406; ufo-urn=anhfMzUzNjAwMDA1NjAwMDAyMjQwNg==; ufo-un=6LCi54ix5aif; ufo-id=1056740882255810560; u-name=jx_3536000056000022406; ufo-nk=6LCi54ix5aif^" ^
+  -H ^"pragma: no-cache^" ^
+  -H ^"priority: u=1, i^" ^
+  -H ^"referer: https://www.ttcdw.cn/p/uc/myClassroom/1135037506901745664/center/1135037696369778688?orgId=1048741401845014528^" ^
+  -H ^"sec-ch-ua: ^\^"Microsoft Edge^\^";v=^\^"159^\^", ^\^"Not/A^)Brand^\^";v=^\^"8^\^", ^\^"Chromium^\^";v=^\^"159^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^" ^
+  -H ^"sec-fetch-dest: empty^" ^
+  -H ^"sec-fetch-mode: cors^" ^
+  -H ^"sec-fetch-site: same-origin^" ^
+  -H ^"user-agent: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0^" &
+curl --url ^"https://www.ttcdw.cn/p/uc/static/img/empty_bg.ebf669a.png^" ^
+  -H ^"accept: image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8^" ^
+  -H ^"accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6^" ^
+  -H ^"cache-control: no-cache^" ^
+  -b ^"CNZZDATA1273209267=484857893-1794884884-^%^7C1794884884; passport=https://www.ttcdw.cn/p/passport; acw_tc=0898640617971525489877877e6cffad6d4dd71472b71284f225b071aecdbb; u-lastLoginTime=1797154086987; u-activeState=1; u-mobileState=2; u-mobile=15079999513; u-preLoginTime=1797153817338; u-token=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-token-legacy=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-id=1056740882255810560; u-account=jx_3536000056000022406; ufo-urn=anhfMzUzNjAwMDA1NjAwMDAyMjQwNg==; ufo-un=6LCi54ix5aif; ufo-id=1056740882255810560; u-name=jx_3536000056000022406; ufo-nk=6LCi54ix5aif^" ^
+  -H ^"pragma: no-cache^" ^
+  -H ^"priority: u=1, i^" ^
+  -H ^"referer: https://www.ttcdw.cn/p/uc/myClassroom/1135037506901745664/center/1135037696369778688?orgId=1048741401845014528^" ^
+  -H ^"sec-ch-ua: ^\^"Microsoft Edge^\^";v=^\^"159^\^", ^\^"Not/A^)Brand^\^";v=^\^"8^\^", ^\^"Chromium^\^";v=^\^"159^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^" ^
+  -H ^"sec-fetch-dest: image^" ^
+  -H ^"sec-fetch-mode: no-cors^" ^
+  -H ^"sec-fetch-site: same-origin^" ^
+  -H ^"user-agent: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0^" &
+curl --url ^"https://www.ttcdw.cn/p/uc/services/org/mem/optional/category/list?projectId=1135037506901745664^&itemId=1188277400846123008^&segmentId=1188277400648990720^" ^
+  -H ^"accept: */*^" ^
+  -H ^"accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6^" ^
+  -H ^"cache-control: no-cache^" ^
+  -b ^"CNZZDATA1273209267=484857893-1794884884-^%^7C1794884884; passport=https://www.ttcdw.cn/p/passport; acw_tc=0898640617971525489877877e6cffad6d4dd71472b71284f225b071aecdbb; u-lastLoginTime=1797154086987; u-activeState=1; u-mobileState=2; u-mobile=15079999513; u-preLoginTime=1797153817338; u-token=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-token-legacy=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-id=1056740882255810560; u-account=jx_3536000056000022406; ufo-urn=anhfMzUzNjAwMDA1NjAwMDAyMjQwNg==; ufo-un=6LCi54ix5aif; ufo-id=1056740882255810560; u-name=jx_3536000056000022406; ufo-nk=6LCi54ix5aif^" ^
+  -H ^"pragma: no-cache^" ^
+  -H ^"priority: u=1, i^" ^
+  -H ^"referer: https://www.ttcdw.cn/p/uc/myClassroom/1135037506901745664/center/1135037696369778688?orgId=1048741401845014528^" ^
+  -H ^"sec-ch-ua: ^\^"Microsoft Edge^\^";v=^\^"159^\^", ^\^"Not/A^)Brand^\^";v=^\^"8^\^", ^\^"Chromium^\^";v=^\^"159^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^" ^
+  -H ^"sec-fetch-dest: empty^" ^
+  -H ^"sec-fetch-mode: cors^" ^
+  -H ^"sec-fetch-site: same-origin^" ^
+  -H ^"user-agent: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0^" &
+curl --url ^"https://www.ttcdw.cn/p/uc/services/org/mem/optional/course/list?pageSize=8^&pageNum=1^&itemId=1188277400846123008^&segmentId=1188277400648990720^&projectId=1135037506901745664^" ^
+  -H ^"accept: */*^" ^
+  -H ^"accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6^" ^
+  -H ^"cache-control: no-cache^" ^
+  -b ^"CNZZDATA1273209267=484857893-1794884884-^%^7C1794884884; passport=https://www.ttcdw.cn/p/passport; acw_tc=0898640617971525489877877e6cffad6d4dd71472b71284f225b071aecdbb; u-lastLoginTime=1797154086987; u-activeState=1; u-mobileState=2; u-mobile=15079999513; u-preLoginTime=1797153817338; u-token=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-token-legacy=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-id=1056740882255810560; u-account=jx_3536000056000022406; ufo-urn=anhfMzUzNjAwMDA1NjAwMDAyMjQwNg==; ufo-un=6LCi54ix5aif; ufo-id=1056740882255810560; u-name=jx_3536000056000022406; ufo-nk=6LCi54ix5aif^" ^
+  -H ^"pragma: no-cache^" ^
+  -H ^"priority: u=1, i^" ^
+  -H ^"referer: https://www.ttcdw.cn/p/uc/myClassroom/1135037506901745664/center/1135037696369778688?orgId=1048741401845014528^" ^
+  -H ^"sec-ch-ua: ^\^"Microsoft Edge^\^";v=^\^"159^\^", ^\^"Not/A^)Brand^\^";v=^\^"8^\^", ^\^"Chromium^\^";v=^\^"159^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^" ^
+  -H ^"sec-fetch-dest: empty^" ^
+  -H ^"sec-fetch-mode: cors^" ^
+  -H ^"sec-fetch-site: same-origin^" ^
+  -H ^"user-agent: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0^" &
+curl --url ^"https://dckj-ks3.dccloud.com.cn/ltedu3/20200120/04878c09-76be-486f-a2ad-4279a749b1f1.jpg^" ^
+  -H ^"accept: image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8^" ^
+  -H ^"accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6^" ^
+  -H ^"cache-control: no-cache^" ^
+  -H ^"pragma: no-cache^" ^
+  -H ^"priority: u=1, i^" ^
+  -H ^"referer: https://www.ttcdw.cn/^" ^
+  -H ^"sec-ch-ua: ^\^"Microsoft Edge^\^";v=^\^"159^\^", ^\^"Not/A^)Brand^\^";v=^\^"8^\^", ^\^"Chromium^\^";v=^\^"159^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^" ^
+  -H ^"sec-fetch-dest: image^" ^
+  -H ^"sec-fetch-mode: no-cors^" ^
+  -H ^"sec-fetch-site: cross-site^" ^
+  -H ^"sec-fetch-storage-access: active^" ^
+  -H ^"user-agent: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0^" &
+curl --url ^"https://dckj-ks3.dccloud.com.cn/ltedu3/20191226/896bbc70-22ec-4577-9e92-e5041f31ec8f.png^" ^
+  -H ^"accept: image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8^" ^
+  -H ^"accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6^" ^
+  -H ^"cache-control: no-cache^" ^
+  -H ^"pragma: no-cache^" ^
+  -H ^"priority: u=1, i^" ^
+  -H ^"referer: https://www.ttcdw.cn/^" ^
+  -H ^"sec-ch-ua: ^\^"Microsoft Edge^\^";v=^\^"159^\^", ^\^"Not/A^)Brand^\^";v=^\^"8^\^", ^\^"Chromium^\^";v=^\^"159^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^" ^
+  -H ^"sec-fetch-dest: image^" ^
+  -H ^"sec-fetch-mode: no-cors^" ^
+  -H ^"sec-fetch-site: cross-site^" ^
+  -H ^"sec-fetch-storage-access: active^" ^
+  -H ^"user-agent: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0^" &
+curl --url ^"https://stugp2014.enetedu.com/uploadFile/2/201512091125552829/6db232efe385444a9d1a1abc4fbfaf30.jpg^" ^
+  -H ^"accept: image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8^" ^
+  -H ^"accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6^" ^
+  -H ^"cache-control: no-cache^" ^
+  -H ^"pragma: no-cache^" ^
+  -H ^"priority: u=1, i^" ^
+  -H ^"referer: https://www.ttcdw.cn/^" ^
+  -H ^"sec-ch-ua: ^\^"Microsoft Edge^\^";v=^\^"159^\^", ^\^"Not/A^)Brand^\^";v=^\^"8^\^", ^\^"Chromium^\^";v=^\^"159^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^" ^
+  -H ^"sec-fetch-dest: image^" ^
+  -H ^"sec-fetch-mode: no-cors^" ^
+  -H ^"sec-fetch-site: cross-site^" ^
+  -H ^"sec-fetch-storage-access: active^" ^
+  -H ^"user-agent: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0^" &
+curl --url ^"https://stugp2014.enetedu.com/uploadFile/2/201509250711462819/d2e37f602e9946f399d9f5862bd0caef.jpg^" ^
+  -H ^"accept: image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8^" ^
+  -H ^"accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6^" ^
+  -H ^"cache-control: no-cache^" ^
+  -H ^"pragma: no-cache^" ^
+  -H ^"priority: u=1, i^" ^
+  -H ^"referer: https://www.ttcdw.cn/^" ^
+  -H ^"sec-ch-ua: ^\^"Microsoft Edge^\^";v=^\^"159^\^", ^\^"Not/A^)Brand^\^";v=^\^"8^\^", ^\^"Chromium^\^";v=^\^"159^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^" ^
+  -H ^"sec-fetch-dest: image^" ^
+  -H ^"sec-fetch-mode: no-cors^" ^
+  -H ^"sec-fetch-site: cross-site^" ^
+  -H ^"sec-fetch-storage-access: active^" ^
+  -H ^"user-agent: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0^" &
+curl --url ^"https://www.ttcdw.cn/p/uc/services/org/mem/jx/optional/course/selected?courseId=1077798362019897344^" ^
+  -H ^"accept: */*^" ^
+  -H ^"accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6^" ^
+  -H ^"cache-control: no-cache^" ^
+  -b ^"CNZZDATA1273209267=484857893-1794884884-^%^7C1794884884; passport=https://www.ttcdw.cn/p/passport; acw_tc=0898640617971525489877877e6cffad6d4dd71472b71284f225b071aecdbb; u-lastLoginTime=1797154086987; u-activeState=1; u-mobileState=2; u-mobile=15079999513; u-preLoginTime=1797153817338; u-token=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-token-legacy=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-id=1056740882255810560; u-account=jx_3536000056000022406; ufo-urn=anhfMzUzNjAwMDA1NjAwMDAyMjQwNg==; ufo-un=6LCi54ix5aif; ufo-id=1056740882255810560; u-name=jx_3536000056000022406; ufo-nk=6LCi54ix5aif^" ^
+  -H ^"pragma: no-cache^" ^
+  -H ^"priority: u=1, i^" ^
+  -H ^"referer: https://www.ttcdw.cn/p/uc/myClassroom/1135037506901745664/center/1135037696369778688?orgId=1048741401845014528^" ^
+  -H ^"sec-ch-ua: ^\^"Microsoft Edge^\^";v=^\^"159^\^", ^\^"Not/A^)Brand^\^";v=^\^"8^\^", ^\^"Chromium^\^";v=^\^"159^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^" ^
+  -H ^"sec-fetch-dest: empty^" ^
+  -H ^"sec-fetch-mode: cors^" ^
+  -H ^"sec-fetch-site: same-origin^" ^
+  -H ^"user-agent: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0^" &
+curl --url ^"https://www.ttcdw.cn/p/uc/services/org/mem/jx/optional/course/selected?courseId=1077798176367742976^" ^
+  -H ^"accept: */*^" ^
+  -H ^"accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6^" ^
+  -H ^"cache-control: no-cache^" ^
+  -b ^"CNZZDATA1273209267=484857893-1794884884-^%^7C1794884884; passport=https://www.ttcdw.cn/p/passport; acw_tc=0898640617971525489877877e6cffad6d4dd71472b71284f225b071aecdbb; u-lastLoginTime=1797154086987; u-activeState=1; u-mobileState=2; u-mobile=15079999513; u-preLoginTime=1797153817338; u-token=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-token-legacy=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-id=1056740882255810560; u-account=jx_3536000056000022406; ufo-urn=anhfMzUzNjAwMDA1NjAwMDAyMjQwNg==; ufo-un=6LCi54ix5aif; ufo-id=1056740882255810560; u-name=jx_3536000056000022406; ufo-nk=6LCi54ix5aif^" ^
+  -H ^"pragma: no-cache^" ^
+  -H ^"priority: u=1, i^" ^
+  -H ^"referer: https://www.ttcdw.cn/p/uc/myClassroom/1135037506901745664/center/1135037696369778688?orgId=1048741401845014528^" ^
+  -H ^"sec-ch-ua: ^\^"Microsoft Edge^\^";v=^\^"159^\^", ^\^"Not/A^)Brand^\^";v=^\^"8^\^", ^\^"Chromium^\^";v=^\^"159^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^" ^
+  -H ^"sec-fetch-dest: empty^" ^
+  -H ^"sec-fetch-mode: cors^" ^
+  -H ^"sec-fetch-site: same-origin^" ^
+  -H ^"user-agent: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0^" &
+curl --url ^"https://www.ttcdw.cn/p/uc/services/org/mem/jx/optional/course/selected?courseId=1142300718082441216^" ^
+  -H ^"accept: */*^" ^
+  -H ^"accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6^" ^
+  -H ^"cache-control: no-cache^" ^
+  -b ^"CNZZDATA1273209267=484857893-1794884884-^%^7C1794884884; passport=https://www.ttcdw.cn/p/passport; acw_tc=0898640617971525489877877e6cffad6d4dd71472b71284f225b071aecdbb; u-lastLoginTime=1797154086987; u-activeState=1; u-mobileState=2; u-mobile=15079999513; u-preLoginTime=1797153817338; u-token=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-token-legacy=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-id=1056740882255810560; u-account=jx_3536000056000022406; ufo-urn=anhfMzUzNjAwMDA1NjAwMDAyMjQwNg==; ufo-un=6LCi54ix5aif; ufo-id=1056740882255810560; u-name=jx_3536000056000022406; ufo-nk=6LCi54ix5aif^" ^
+  -H ^"pragma: no-cache^" ^
+  -H ^"priority: u=1, i^" ^
+  -H ^"referer: https://www.ttcdw.cn/p/uc/myClassroom/1135037506901745664/center/1135037696369778688?orgId=1048741401845014528^" ^
+  -H ^"sec-ch-ua: ^\^"Microsoft Edge^\^";v=^\^"159^\^", ^\^"Not/A^)Brand^\^";v=^\^"8^\^", ^\^"Chromium^\^";v=^\^"159^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^" ^
+  -H ^"sec-fetch-dest: empty^" ^
+  -H ^"sec-fetch-mode: cors^" ^
+  -H ^"sec-fetch-site: same-origin^" ^
+  -H ^"user-agent: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0^" &
+curl --url ^"https://www.ttcdw.cn/p/uc/services/org/mem/jx/optional/course/selected?courseId=1142297818177110016^" ^
+  -H ^"accept: */*^" ^
+  -H ^"accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6^" ^
+  -H ^"cache-control: no-cache^" ^
+  -b ^"CNZZDATA1273209267=484857893-1794884884-^%^7C1794884884; passport=https://www.ttcdw.cn/p/passport; acw_tc=0898640617971525489877877e6cffad6d4dd71472b71284f225b071aecdbb; u-lastLoginTime=1797154086987; u-activeState=1; u-mobileState=2; u-mobile=15079999513; u-preLoginTime=1797153817338; u-token=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-token-legacy=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-id=1056740882255810560; u-account=jx_3536000056000022406; ufo-urn=anhfMzUzNjAwMDA1NjAwMDAyMjQwNg==; ufo-un=6LCi54ix5aif; ufo-id=1056740882255810560; u-name=jx_3536000056000022406; ufo-nk=6LCi54ix5aif^" ^
+  -H ^"pragma: no-cache^" ^
+  -H ^"priority: u=1, i^" ^
+  -H ^"referer: https://www.ttcdw.cn/p/uc/myClassroom/1135037506901745664/center/1135037696369778688?orgId=1048741401845014528^" ^
+  -H ^"sec-ch-ua: ^\^"Microsoft Edge^\^";v=^\^"159^\^", ^\^"Not/A^)Brand^\^";v=^\^"8^\^", ^\^"Chromium^\^";v=^\^"159^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^" ^
+  -H ^"sec-fetch-dest: empty^" ^
+  -H ^"sec-fetch-mode: cors^" ^
+  -H ^"sec-fetch-site: same-origin^" ^
+  -H ^"user-agent: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0^" &
+curl --url ^"https://www.ttcdw.cn/p/uc/services/org/mem/jx/optional/course/selected?courseId=1074817062373650432^" ^
+  -H ^"accept: */*^" ^
+  -H ^"accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6^" ^
+  -H ^"cache-control: no-cache^" ^
+  -b ^"CNZZDATA1273209267=484857893-1794884884-^%^7C1794884884; passport=https://www.ttcdw.cn/p/passport; acw_tc=0898640617971525489877877e6cffad6d4dd71472b71284f225b071aecdbb; u-lastLoginTime=1797154086987; u-activeState=1; u-mobileState=2; u-mobile=15079999513; u-preLoginTime=1797153817338; u-token=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-token-legacy=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-id=1056740882255810560; u-account=jx_3536000056000022406; ufo-urn=anhfMzUzNjAwMDA1NjAwMDAyMjQwNg==; ufo-un=6LCi54ix5aif; ufo-id=1056740882255810560; u-name=jx_3536000056000022406; ufo-nk=6LCi54ix5aif^" ^
+  -H ^"pragma: no-cache^" ^
+  -H ^"priority: u=1, i^" ^
+  -H ^"referer: https://www.ttcdw.cn/p/uc/myClassroom/1135037506901745664/center/1135037696369778688?orgId=1048741401845014528^" ^
+  -H ^"sec-ch-ua: ^\^"Microsoft Edge^\^";v=^\^"159^\^", ^\^"Not/A^)Brand^\^";v=^\^"8^\^", ^\^"Chromium^\^";v=^\^"159^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^" ^
+  -H ^"sec-fetch-dest: empty^" ^
+  -H ^"sec-fetch-mode: cors^" ^
+  -H ^"sec-fetch-site: same-origin^" ^
+  -H ^"user-agent: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0^" &
+curl --url ^"https://www.ttcdw.cn/p/uc/services/org/mem/jx/optional/course/selected?courseId=1142297973659607040^" ^
+  -H ^"accept: */*^" ^
+  -H ^"accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6^" ^
+  -H ^"cache-control: no-cache^" ^
+  -b ^"CNZZDATA1273209267=484857893-1794884884-^%^7C1794884884; passport=https://www.ttcdw.cn/p/passport; acw_tc=0898640617971525489877877e6cffad6d4dd71472b71284f225b071aecdbb; u-lastLoginTime=1797154086987; u-activeState=1; u-mobileState=2; u-mobile=15079999513; u-preLoginTime=1797153817338; u-token=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-token-legacy=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-id=1056740882255810560; u-account=jx_3536000056000022406; ufo-urn=anhfMzUzNjAwMDA1NjAwMDAyMjQwNg==; ufo-un=6LCi54ix5aif; ufo-id=1056740882255810560; u-name=jx_3536000056000022406; ufo-nk=6LCi54ix5aif^" ^
+  -H ^"pragma: no-cache^" ^
+  -H ^"priority: u=1, i^" ^
+  -H ^"referer: https://www.ttcdw.cn/p/uc/myClassroom/1135037506901745664/center/1135037696369778688?orgId=1048741401845014528^" ^
+  -H ^"sec-ch-ua: ^\^"Microsoft Edge^\^";v=^\^"159^\^", ^\^"Not/A^)Brand^\^";v=^\^"8^\^", ^\^"Chromium^\^";v=^\^"159^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^" ^
+  -H ^"sec-fetch-dest: empty^" ^
+  -H ^"sec-fetch-mode: cors^" ^
+  -H ^"sec-fetch-site: same-origin^" ^
+  -H ^"user-agent: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0^" &
+curl --url ^"https://www.ttcdw.cn/p/uc/services/org/mem/jx/optional/course/selected?courseId=1142297638225985536^" ^
+  -H ^"accept: */*^" ^
+  -H ^"accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6^" ^
+  -H ^"cache-control: no-cache^" ^
+  -b ^"CNZZDATA1273209267=484857893-1794884884-^%^7C1794884884; passport=https://www.ttcdw.cn/p/passport; acw_tc=0898640617971525489877877e6cffad6d4dd71472b71284f225b071aecdbb; u-lastLoginTime=1797154086987; u-activeState=1; u-mobileState=2; u-mobile=15079999513; u-preLoginTime=1797153817338; u-token=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-token-legacy=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-id=1056740882255810560; u-account=jx_3536000056000022406; ufo-urn=anhfMzUzNjAwMDA1NjAwMDAyMjQwNg==; ufo-un=6LCi54ix5aif; ufo-id=1056740882255810560; u-name=jx_3536000056000022406; ufo-nk=6LCi54ix5aif^" ^
+  -H ^"pragma: no-cache^" ^
+  -H ^"priority: u=1, i^" ^
+  -H ^"referer: https://www.ttcdw.cn/p/uc/myClassroom/1135037506901745664/center/1135037696369778688?orgId=1048741401845014528^" ^
+  -H ^"sec-ch-ua: ^\^"Microsoft Edge^\^";v=^\^"159^\^", ^\^"Not/A^)Brand^\^";v=^\^"8^\^", ^\^"Chromium^\^";v=^\^"159^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^" ^
+  -H ^"sec-fetch-dest: empty^" ^
+  -H ^"sec-fetch-mode: cors^" ^
+  -H ^"sec-fetch-site: same-origin^" ^
+  -H ^"user-agent: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0^" &
+curl --url ^"https://www.ttcdw.cn/p/uc/services/org/mem/jx/optional/course/selected?courseId=1074569519577153536^" ^
+  -H ^"accept: */*^" ^
+  -H ^"accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6^" ^
+  -H ^"cache-control: no-cache^" ^
+  -b ^"CNZZDATA1273209267=484857893-1794884884-^%^7C1794884884; passport=https://www.ttcdw.cn/p/passport; acw_tc=0898640617971525489877877e6cffad6d4dd71472b71284f225b071aecdbb; u-lastLoginTime=1797154086987; u-activeState=1; u-mobileState=2; u-mobile=15079999513; u-preLoginTime=1797153817338; u-token=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-token-legacy=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-id=1056740882255810560; u-account=jx_3536000056000022406; ufo-urn=anhfMzUzNjAwMDA1NjAwMDAyMjQwNg==; ufo-un=6LCi54ix5aif; ufo-id=1056740882255810560; u-name=jx_3536000056000022406; ufo-nk=6LCi54ix5aif^" ^
+  -H ^"pragma: no-cache^" ^
+  -H ^"priority: u=1, i^" ^
+  -H ^"referer: https://www.ttcdw.cn/p/uc/myClassroom/1135037506901745664/center/1135037696369778688?orgId=1048741401845014528^" ^
+  -H ^"sec-ch-ua: ^\^"Microsoft Edge^\^";v=^\^"159^\^", ^\^"Not/A^)Brand^\^";v=^\^"8^\^", ^\^"Chromium^\^";v=^\^"159^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^" ^
+  -H ^"sec-fetch-dest: empty^" ^
+  -H ^"sec-fetch-mode: cors^" ^
+  -H ^"sec-fetch-site: same-origin^" ^
+  -H ^"user-agent: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0^" &
+curl --url ^"https://www.ttcdw.cn/p/uc/services/org/mem/optional/course/list?pageSize=8^&pageNum=2^&itemId=1188277400846123008^&segmentId=1188277400648990720^&projectId=1135037506901745664^" ^
+  -H ^"accept: */*^" ^
+  -H ^"accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6^" ^
+  -H ^"cache-control: no-cache^" ^
+  -b ^"CNZZDATA1273209267=484857893-1794884884-^%^7C1794884884; passport=https://www.ttcdw.cn/p/passport; acw_tc=0898640617971525489877877e6cffad6d4dd71472b71284f225b071aecdbb; u-lastLoginTime=1797154086987; u-activeState=1; u-mobileState=2; u-mobile=15079999513; u-preLoginTime=1797153817338; u-token=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-token-legacy=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-id=1056740882255810560; u-account=jx_3536000056000022406; ufo-urn=anhfMzUzNjAwMDA1NjAwMDAyMjQwNg==; ufo-un=6LCi54ix5aif; ufo-id=1056740882255810560; u-name=jx_3536000056000022406; ufo-nk=6LCi54ix5aif^" ^
+  -H ^"pragma: no-cache^" ^
+  -H ^"priority: u=1, i^" ^
+  -H ^"referer: https://www.ttcdw.cn/p/uc/myClassroom/1135037506901745664/center/1135037696369778688?orgId=1048741401845014528^" ^
+  -H ^"sec-ch-ua: ^\^"Microsoft Edge^\^";v=^\^"159^\^", ^\^"Not/A^)Brand^\^";v=^\^"8^\^", ^\^"Chromium^\^";v=^\^"159^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^" ^
+  -H ^"sec-fetch-dest: empty^" ^
+  -H ^"sec-fetch-mode: cors^" ^
+  -H ^"sec-fetch-site: same-origin^" ^
+  -H ^"user-agent: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0^" &
+curl --url ^"https://stugp2014.enetedu.com/uploadFile/2/201509210947356901/7df87d26a4354399ab76806296a77b0b.jpg^" ^
+  -H ^"accept: image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8^" ^
+  -H ^"accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6^" ^
+  -H ^"cache-control: no-cache^" ^
+  -H ^"pragma: no-cache^" ^
+  -H ^"priority: i^" ^
+  -H ^"referer: https://www.ttcdw.cn/^" ^
+  -H ^"sec-ch-ua: ^\^"Microsoft Edge^\^";v=^\^"159^\^", ^\^"Not/A^)Brand^\^";v=^\^"8^\^", ^\^"Chromium^\^";v=^\^"159^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^" ^
+  -H ^"sec-fetch-dest: image^" ^
+  -H ^"sec-fetch-mode: no-cors^" ^
+  -H ^"sec-fetch-site: cross-site^" ^
+  -H ^"sec-fetch-storage-access: active^" ^
+  -H ^"user-agent: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0^" &
+curl --url ^"https://stugp2014.enetedu.com/uploadFile/2/201601261109453386/21447cc74b76451f863e4cc52df421f0.jpg^" ^
+  -H ^"accept: image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8^" ^
+  -H ^"accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6^" ^
+  -H ^"cache-control: no-cache^" ^
+  -H ^"pragma: no-cache^" ^
+  -H ^"priority: i^" ^
+  -H ^"referer: https://www.ttcdw.cn/^" ^
+  -H ^"sec-ch-ua: ^\^"Microsoft Edge^\^";v=^\^"159^\^", ^\^"Not/A^)Brand^\^";v=^\^"8^\^", ^\^"Chromium^\^";v=^\^"159^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^" ^
+  -H ^"sec-fetch-dest: image^" ^
+  -H ^"sec-fetch-mode: no-cors^" ^
+  -H ^"sec-fetch-site: cross-site^" ^
+  -H ^"sec-fetch-storage-access: active^" ^
+  -H ^"user-agent: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0^" &
+curl --url ^"https://www.ttcdw.cn/p/uc/services/org/mem/jx/optional/course/selected?courseId=1142300422697287680^" ^
+  -H ^"accept: */*^" ^
+  -H ^"accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6^" ^
+  -H ^"cache-control: no-cache^" ^
+  -b ^"CNZZDATA1273209267=484857893-1794884884-^%^7C1794884884; passport=https://www.ttcdw.cn/p/passport; acw_tc=0898640617971525489877877e6cffad6d4dd71472b71284f225b071aecdbb; u-lastLoginTime=1797154086987; u-activeState=1; u-mobileState=2; u-mobile=15079999513; u-preLoginTime=1797153817338; u-token=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-token-legacy=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-id=1056740882255810560; u-account=jx_3536000056000022406; ufo-urn=anhfMzUzNjAwMDA1NjAwMDAyMjQwNg==; ufo-un=6LCi54ix5aif; ufo-id=1056740882255810560; u-name=jx_3536000056000022406; ufo-nk=6LCi54ix5aif^" ^
+  -H ^"pragma: no-cache^" ^
+  -H ^"priority: u=1, i^" ^
+  -H ^"referer: https://www.ttcdw.cn/p/uc/myClassroom/1135037506901745664/center/1135037696369778688?orgId=1048741401845014528^" ^
+  -H ^"sec-ch-ua: ^\^"Microsoft Edge^\^";v=^\^"159^\^", ^\^"Not/A^)Brand^\^";v=^\^"8^\^", ^\^"Chromium^\^";v=^\^"159^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^" ^
+  -H ^"sec-fetch-dest: empty^" ^
+  -H ^"sec-fetch-mode: cors^" ^
+  -H ^"sec-fetch-site: same-origin^" ^
+  -H ^"user-agent: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0^" &
+curl --url ^"https://www.ttcdw.cn/p/uc/services/org/mem/jx/optional/course/selected?courseId=1142298319527755776^" ^
+  -H ^"accept: */*^" ^
+  -H ^"accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6^" ^
+  -H ^"cache-control: no-cache^" ^
+  -b ^"CNZZDATA1273209267=484857893-1794884884-^%^7C1794884884; passport=https://www.ttcdw.cn/p/passport; acw_tc=0898640617971525489877877e6cffad6d4dd71472b71284f225b071aecdbb; u-lastLoginTime=1797154086987; u-activeState=1; u-mobileState=2; u-mobile=15079999513; u-preLoginTime=1797153817338; u-token=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-token-legacy=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-id=1056740882255810560; u-account=jx_3536000056000022406; ufo-urn=anhfMzUzNjAwMDA1NjAwMDAyMjQwNg==; ufo-un=6LCi54ix5aif; ufo-id=1056740882255810560; u-name=jx_3536000056000022406; ufo-nk=6LCi54ix5aif^" ^
+  -H ^"pragma: no-cache^" ^
+  -H ^"priority: u=1, i^" ^
+  -H ^"referer: https://www.ttcdw.cn/p/uc/myClassroom/1135037506901745664/center/1135037696369778688?orgId=1048741401845014528^" ^
+  -H ^"sec-ch-ua: ^\^"Microsoft Edge^\^";v=^\^"159^\^", ^\^"Not/A^)Brand^\^";v=^\^"8^\^", ^\^"Chromium^\^";v=^\^"159^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^" ^
+  -H ^"sec-fetch-dest: empty^" ^
+  -H ^"sec-fetch-mode: cors^" ^
+  -H ^"sec-fetch-site: same-origin^" ^
+  -H ^"user-agent: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0^" &
+curl --url ^"https://www.ttcdw.cn/p/uc/services/org/mem/jx/optional/course/selected?courseId=1142302185051836416^" ^
+  -H ^"accept: */*^" ^
+  -H ^"accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6^" ^
+  -H ^"cache-control: no-cache^" ^
+  -b ^"CNZZDATA1273209267=484857893-1794884884-^%^7C1794884884; passport=https://www.ttcdw.cn/p/passport; acw_tc=0898640617971525489877877e6cffad6d4dd71472b71284f225b071aecdbb; u-lastLoginTime=1797154086987; u-activeState=1; u-mobileState=2; u-mobile=15079999513; u-preLoginTime=1797153817338; u-token=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-token-legacy=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-id=1056740882255810560; u-account=jx_3536000056000022406; ufo-urn=anhfMzUzNjAwMDA1NjAwMDAyMjQwNg==; ufo-un=6LCi54ix5aif; ufo-id=1056740882255810560; u-name=jx_3536000056000022406; ufo-nk=6LCi54ix5aif^" ^
+  -H ^"pragma: no-cache^" ^
+  -H ^"priority: u=1, i^" ^
+  -H ^"referer: https://www.ttcdw.cn/p/uc/myClassroom/1135037506901745664/center/1135037696369778688?orgId=1048741401845014528^" ^
+  -H ^"sec-ch-ua: ^\^"Microsoft Edge^\^";v=^\^"159^\^", ^\^"Not/A^)Brand^\^";v=^\^"8^\^", ^\^"Chromium^\^";v=^\^"159^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^" ^
+  -H ^"sec-fetch-dest: empty^" ^
+  -H ^"sec-fetch-mode: cors^" ^
+  -H ^"sec-fetch-site: same-origin^" ^
+  -H ^"user-agent: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0^" &
+curl --url ^"https://www.ttcdw.cn/p/uc/services/org/mem/jx/optional/course/selected?courseId=1142301909570961408^" ^
+  -H ^"accept: */*^" ^
+  -H ^"accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6^" ^
+  -H ^"cache-control: no-cache^" ^
+  -b ^"CNZZDATA1273209267=484857893-1794884884-^%^7C1794884884; passport=https://www.ttcdw.cn/p/passport; acw_tc=0898640617971525489877877e6cffad6d4dd71472b71284f225b071aecdbb; u-lastLoginTime=1797154086987; u-activeState=1; u-mobileState=2; u-mobile=15079999513; u-preLoginTime=1797153817338; u-token=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-token-legacy=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-id=1056740882255810560; u-account=jx_3536000056000022406; ufo-urn=anhfMzUzNjAwMDA1NjAwMDAyMjQwNg==; ufo-un=6LCi54ix5aif; ufo-id=1056740882255810560; u-name=jx_3536000056000022406; ufo-nk=6LCi54ix5aif^" ^
+  -H ^"pragma: no-cache^" ^
+  -H ^"priority: u=1, i^" ^
+  -H ^"referer: https://www.ttcdw.cn/p/uc/myClassroom/1135037506901745664/center/1135037696369778688?orgId=1048741401845014528^" ^
+  -H ^"sec-ch-ua: ^\^"Microsoft Edge^\^";v=^\^"159^\^", ^\^"Not/A^)Brand^\^";v=^\^"8^\^", ^\^"Chromium^\^";v=^\^"159^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^" ^
+  -H ^"sec-fetch-dest: empty^" ^
+  -H ^"sec-fetch-mode: cors^" ^
+  -H ^"sec-fetch-site: same-origin^" ^
+  -H ^"user-agent: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0^" &
+curl --url ^"https://www.ttcdw.cn/p/uc/services/org/mem/jx/optional/course/selected?courseId=1074454666572840960^" ^
+  -H ^"accept: */*^" ^
+  -H ^"accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6^" ^
+  -H ^"cache-control: no-cache^" ^
+  -b ^"CNZZDATA1273209267=484857893-1794884884-^%^7C1794884884; passport=https://www.ttcdw.cn/p/passport; acw_tc=0898640617971525489877877e6cffad6d4dd71472b71284f225b071aecdbb; u-lastLoginTime=1797154086987; u-activeState=1; u-mobileState=2; u-mobile=15079999513; u-preLoginTime=1797153817338; u-token=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-token-legacy=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-id=1056740882255810560; u-account=jx_3536000056000022406; ufo-urn=anhfMzUzNjAwMDA1NjAwMDAyMjQwNg==; ufo-un=6LCi54ix5aif; ufo-id=1056740882255810560; u-name=jx_3536000056000022406; ufo-nk=6LCi54ix5aif^" ^
+  -H ^"pragma: no-cache^" ^
+  -H ^"priority: u=1, i^" ^
+  -H ^"referer: https://www.ttcdw.cn/p/uc/myClassroom/1135037506901745664/center/1135037696369778688?orgId=1048741401845014528^" ^
+  -H ^"sec-ch-ua: ^\^"Microsoft Edge^\^";v=^\^"159^\^", ^\^"Not/A^)Brand^\^";v=^\^"8^\^", ^\^"Chromium^\^";v=^\^"159^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^" ^
+  -H ^"sec-fetch-dest: empty^" ^
+  -H ^"sec-fetch-mode: cors^" ^
+  -H ^"sec-fetch-site: same-origin^" ^
+  -H ^"user-agent: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0^" &
+curl --url ^"https://www.ttcdw.cn/p/uc/services/org/mem/jx/optional/course/selected?courseId=1051694788129026048^" ^
+  -H ^"accept: */*^" ^
+  -H ^"accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6^" ^
+  -H ^"cache-control: no-cache^" ^
+  -b ^"CNZZDATA1273209267=484857893-1794884884-^%^7C1794884884; passport=https://www.ttcdw.cn/p/passport; acw_tc=0898640617971525489877877e6cffad6d4dd71472b71284f225b071aecdbb; u-lastLoginTime=1797154086987; u-activeState=1; u-mobileState=2; u-mobile=15079999513; u-preLoginTime=1797153817338; u-token=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-token-legacy=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-id=1056740882255810560; u-account=jx_3536000056000022406; ufo-urn=anhfMzUzNjAwMDA1NjAwMDAyMjQwNg==; ufo-un=6LCi54ix5aif; ufo-id=1056740882255810560; u-name=jx_3536000056000022406; ufo-nk=6LCi54ix5aif^" ^
+  -H ^"pragma: no-cache^" ^
+  -H ^"priority: u=1, i^" ^
+  -H ^"referer: https://www.ttcdw.cn/p/uc/myClassroom/1135037506901745664/center/1135037696369778688?orgId=1048741401845014528^" ^
+  -H ^"sec-ch-ua: ^\^"Microsoft Edge^\^";v=^\^"159^\^", ^\^"Not/A^)Brand^\^";v=^\^"8^\^", ^\^"Chromium^\^";v=^\^"159^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^" ^
+  -H ^"sec-fetch-dest: empty^" ^
+  -H ^"sec-fetch-mode: cors^" ^
+  -H ^"sec-fetch-site: same-origin^" ^
+  -H ^"user-agent: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0^" &
+curl --url ^"https://www.ttcdw.cn/p/uc/services/org/mem/jx/optional/course/selected?courseId=1142297920035430400^" ^
+  -H ^"accept: */*^" ^
+  -H ^"accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6^" ^
+  -H ^"cache-control: no-cache^" ^
+  -b ^"CNZZDATA1273209267=484857893-1794884884-^%^7C1794884884; passport=https://www.ttcdw.cn/p/passport; acw_tc=0898640617971525489877877e6cffad6d4dd71472b71284f225b071aecdbb; u-lastLoginTime=1797154086987; u-activeState=1; u-mobileState=2; u-mobile=15079999513; u-preLoginTime=1797153817338; u-token=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-token-legacy=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-id=1056740882255810560; u-account=jx_3536000056000022406; ufo-urn=anhfMzUzNjAwMDA1NjAwMDAyMjQwNg==; ufo-un=6LCi54ix5aif; ufo-id=1056740882255810560; u-name=jx_3536000056000022406; ufo-nk=6LCi54ix5aif^" ^
+  -H ^"pragma: no-cache^" ^
+  -H ^"priority: u=1, i^" ^
+  -H ^"referer: https://www.ttcdw.cn/p/uc/myClassroom/1135037506901745664/center/1135037696369778688?orgId=1048741401845014528^" ^
+  -H ^"sec-ch-ua: ^\^"Microsoft Edge^\^";v=^\^"159^\^", ^\^"Not/A^)Brand^\^";v=^\^"8^\^", ^\^"Chromium^\^";v=^\^"159^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^" ^
+  -H ^"sec-fetch-dest: empty^" ^
+  -H ^"sec-fetch-mode: cors^" ^
+  -H ^"sec-fetch-site: same-origin^" ^
+  -H ^"user-agent: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0^" &
+curl --url ^"https://www.ttcdw.cn/p/uc/services/org/mem/jx/optional/course/selected?courseId=1074212470204907520^" ^
+  -H ^"accept: */*^" ^
+  -H ^"accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6^" ^
+  -H ^"cache-control: no-cache^" ^
+  -b ^"CNZZDATA1273209267=484857893-1794884884-^%^7C1794884884; passport=https://www.ttcdw.cn/p/passport; acw_tc=0898640617971525489877877e6cffad6d4dd71472b71284f225b071aecdbb; u-lastLoginTime=1797154086987; u-activeState=1; u-mobileState=2; u-mobile=15079999513; u-preLoginTime=1797153817338; u-token=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-token-legacy=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-id=1056740882255810560; u-account=jx_3536000056000022406; ufo-urn=anhfMzUzNjAwMDA1NjAwMDAyMjQwNg==; ufo-un=6LCi54ix5aif; ufo-id=1056740882255810560; u-name=jx_3536000056000022406; ufo-nk=6LCi54ix5aif^" ^
+  -H ^"pragma: no-cache^" ^
+  -H ^"priority: u=1, i^" ^
+  -H ^"referer: https://www.ttcdw.cn/p/uc/myClassroom/1135037506901745664/center/1135037696369778688?orgId=1048741401845014528^" ^
+  -H ^"sec-ch-ua: ^\^"Microsoft Edge^\^";v=^\^"159^\^", ^\^"Not/A^)Brand^\^";v=^\^"8^\^", ^\^"Chromium^\^";v=^\^"159^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^" ^
+  -H ^"sec-fetch-dest: empty^" ^
+  -H ^"sec-fetch-mode: cors^" ^
+  -H ^"sec-fetch-site: same-origin^" ^
+  -H ^"user-agent: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0^" &
+curl --url ^"https://www.ttcdw.cn/p/uc/services/org/mem/optional/course/list?pageSize=8^&pageNum=4^&itemId=1188277400846123008^&segmentId=1188277400648990720^&projectId=1135037506901745664^" ^
+  -H ^"accept: */*^" ^
+  -H ^"accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6^" ^
+  -H ^"cache-control: no-cache^" ^
+  -b ^"CNZZDATA1273209267=484857893-1794884884-^%^7C1794884884; passport=https://www.ttcdw.cn/p/passport; acw_tc=0898640617971525489877877e6cffad6d4dd71472b71284f225b071aecdbb; u-lastLoginTime=1797154086987; u-activeState=1; u-mobileState=2; u-mobile=15079999513; u-preLoginTime=1797153817338; u-token=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-token-legacy=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-id=1056740882255810560; u-account=jx_3536000056000022406; ufo-urn=anhfMzUzNjAwMDA1NjAwMDAyMjQwNg==; ufo-un=6LCi54ix5aif; ufo-id=1056740882255810560; u-name=jx_3536000056000022406; ufo-nk=6LCi54ix5aif^" ^
+  -H ^"pragma: no-cache^" ^
+  -H ^"priority: u=1, i^" ^
+  -H ^"referer: https://www.ttcdw.cn/p/uc/myClassroom/1135037506901745664/center/1135037696369778688?orgId=1048741401845014528^" ^
+  -H ^"sec-ch-ua: ^\^"Microsoft Edge^\^";v=^\^"159^\^", ^\^"Not/A^)Brand^\^";v=^\^"8^\^", ^\^"Chromium^\^";v=^\^"159^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^" ^
+  -H ^"sec-fetch-dest: empty^" ^
+  -H ^"sec-fetch-mode: cors^" ^
+  -H ^"sec-fetch-site: same-origin^" ^
+  -H ^"user-agent: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0^" &
+curl --url ^"https://stugp2014.enetedu.com/uploadFile/29/201804/201804250247043540/ee188105c017405d910f1c4b87cb46a1.jpg^" ^
+  -H ^"accept: image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8^" ^
+  -H ^"accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6^" ^
+  -H ^"cache-control: no-cache^" ^
+  -H ^"pragma: no-cache^" ^
+  -H ^"priority: u=1, i^" ^
+  -H ^"referer: https://www.ttcdw.cn/^" ^
+  -H ^"sec-ch-ua: ^\^"Microsoft Edge^\^";v=^\^"159^\^", ^\^"Not/A^)Brand^\^";v=^\^"8^\^", ^\^"Chromium^\^";v=^\^"159^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^" ^
+  -H ^"sec-fetch-dest: image^" ^
+  -H ^"sec-fetch-mode: no-cors^" ^
+  -H ^"sec-fetch-site: cross-site^" ^
+  -H ^"sec-fetch-storage-access: active^" ^
+  -H ^"user-agent: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0^" &
+curl --url ^"https://stugp2014.enetedu.com/uploadFile/2/201510201236252545/f904616b362440f1b501e3fd72d784ba.jpg^" ^
+  -H ^"accept: image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8^" ^
+  -H ^"accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6^" ^
+  -H ^"cache-control: no-cache^" ^
+  -H ^"pragma: no-cache^" ^
+  -H ^"priority: u=1, i^" ^
+  -H ^"referer: https://www.ttcdw.cn/^" ^
+  -H ^"sec-ch-ua: ^\^"Microsoft Edge^\^";v=^\^"159^\^", ^\^"Not/A^)Brand^\^";v=^\^"8^\^", ^\^"Chromium^\^";v=^\^"159^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^" ^
+  -H ^"sec-fetch-dest: image^" ^
+  -H ^"sec-fetch-mode: no-cors^" ^
+  -H ^"sec-fetch-site: cross-site^" ^
+  -H ^"sec-fetch-storage-access: active^" ^
+  -H ^"user-agent: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0^" &
+curl --url ^"https://stugp2014.enetedu.com/uploadFile/2/201601220955588965/ed08a03e696b431ebe80f04e71c9f7b0.jpg^" ^
+  -H ^"accept: image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8^" ^
+  -H ^"accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6^" ^
+  -H ^"cache-control: no-cache^" ^
+  -H ^"pragma: no-cache^" ^
+  -H ^"priority: u=1, i^" ^
+  -H ^"referer: https://www.ttcdw.cn/^" ^
+  -H ^"sec-ch-ua: ^\^"Microsoft Edge^\^";v=^\^"159^\^", ^\^"Not/A^)Brand^\^";v=^\^"8^\^", ^\^"Chromium^\^";v=^\^"159^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^" ^
+  -H ^"sec-fetch-dest: image^" ^
+  -H ^"sec-fetch-mode: no-cors^" ^
+  -H ^"sec-fetch-site: cross-site^" ^
+  -H ^"sec-fetch-storage-access: active^" ^
+  -H ^"user-agent: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0^" &
+curl --url ^"https://www.ttcdw.cn/p/uc/services/org/mem/jx/optional/course/selected?courseId=1142302133700972544^" ^
+  -H ^"accept: */*^" ^
+  -H ^"accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6^" ^
+  -H ^"cache-control: no-cache^" ^
+  -b ^"CNZZDATA1273209267=484857893-1794884884-^%^7C1794884884; passport=https://www.ttcdw.cn/p/passport; acw_tc=0898640617971525489877877e6cffad6d4dd71472b71284f225b071aecdbb; u-lastLoginTime=1797154086987; u-activeState=1; u-mobileState=2; u-mobile=15079999513; u-preLoginTime=1797153817338; u-token=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-token-legacy=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-id=1056740882255810560; u-account=jx_3536000056000022406; ufo-urn=anhfMzUzNjAwMDA1NjAwMDAyMjQwNg==; ufo-un=6LCi54ix5aif; ufo-id=1056740882255810560; u-name=jx_3536000056000022406; ufo-nk=6LCi54ix5aif^" ^
+  -H ^"pragma: no-cache^" ^
+  -H ^"priority: u=1, i^" ^
+  -H ^"referer: https://www.ttcdw.cn/p/uc/myClassroom/1135037506901745664/center/1135037696369778688?orgId=1048741401845014528^" ^
+  -H ^"sec-ch-ua: ^\^"Microsoft Edge^\^";v=^\^"159^\^", ^\^"Not/A^)Brand^\^";v=^\^"8^\^", ^\^"Chromium^\^";v=^\^"159^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^" ^
+  -H ^"sec-fetch-dest: empty^" ^
+  -H ^"sec-fetch-mode: cors^" ^
+  -H ^"sec-fetch-site: same-origin^" ^
+  -H ^"user-agent: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0^" &
+curl --url ^"https://www.ttcdw.cn/p/uc/services/org/mem/jx/optional/course/selected?courseId=1142300586841022464^" ^
+  -H ^"accept: */*^" ^
+  -H ^"accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6^" ^
+  -H ^"cache-control: no-cache^" ^
+  -b ^"CNZZDATA1273209267=484857893-1794884884-^%^7C1794884884; passport=https://www.ttcdw.cn/p/passport; acw_tc=0898640617971525489877877e6cffad6d4dd71472b71284f225b071aecdbb; u-lastLoginTime=1797154086987; u-activeState=1; u-mobileState=2; u-mobile=15079999513; u-preLoginTime=1797153817338; u-token=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-token-legacy=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-id=1056740882255810560; u-account=jx_3536000056000022406; ufo-urn=anhfMzUzNjAwMDA1NjAwMDAyMjQwNg==; ufo-un=6LCi54ix5aif; ufo-id=1056740882255810560; u-name=jx_3536000056000022406; ufo-nk=6LCi54ix5aif^" ^
+  -H ^"pragma: no-cache^" ^
+  -H ^"priority: u=1, i^" ^
+  -H ^"referer: https://www.ttcdw.cn/p/uc/myClassroom/1135037506901745664/center/1135037696369778688?orgId=1048741401845014528^" ^
+  -H ^"sec-ch-ua: ^\^"Microsoft Edge^\^";v=^\^"159^\^", ^\^"Not/A^)Brand^\^";v=^\^"8^\^", ^\^"Chromium^\^";v=^\^"159^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^" ^
+  -H ^"sec-fetch-dest: empty^" ^
+  -H ^"sec-fetch-mode: cors^" ^
+  -H ^"sec-fetch-site: same-origin^" ^
+  -H ^"user-agent: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0^" &
+curl --url ^"https://www.ttcdw.cn/p/uc/services/org/mem/jx/optional/course/selected?courseId=1051693574200979456^" ^
+  -H ^"accept: */*^" ^
+  -H ^"accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6^" ^
+  -H ^"cache-control: no-cache^" ^
+  -b ^"CNZZDATA1273209267=484857893-1794884884-^%^7C1794884884; passport=https://www.ttcdw.cn/p/passport; acw_tc=0898640617971525489877877e6cffad6d4dd71472b71284f225b071aecdbb; u-lastLoginTime=1797154086987; u-activeState=1; u-mobileState=2; u-mobile=15079999513; u-preLoginTime=1797153817338; u-token=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-token-legacy=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-id=1056740882255810560; u-account=jx_3536000056000022406; ufo-urn=anhfMzUzNjAwMDA1NjAwMDAyMjQwNg==; ufo-un=6LCi54ix5aif; ufo-id=1056740882255810560; u-name=jx_3536000056000022406; ufo-nk=6LCi54ix5aif^" ^
+  -H ^"pragma: no-cache^" ^
+  -H ^"priority: u=1, i^" ^
+  -H ^"referer: https://www.ttcdw.cn/p/uc/myClassroom/1135037506901745664/center/1135037696369778688?orgId=1048741401845014528^" ^
+  -H ^"sec-ch-ua: ^\^"Microsoft Edge^\^";v=^\^"159^\^", ^\^"Not/A^)Brand^\^";v=^\^"8^\^", ^\^"Chromium^\^";v=^\^"159^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^" ^
+  -H ^"sec-fetch-dest: empty^" ^
+  -H ^"sec-fetch-mode: cors^" ^
+  -H ^"sec-fetch-site: same-origin^" ^
+  -H ^"user-agent: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0^" &
+curl --url ^"https://www.ttcdw.cn/p/uc/services/org/mem/jx/optional/course/selected?courseId=1082188136917118976^" ^
+  -H ^"accept: */*^" ^
+  -H ^"accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6^" ^
+  -H ^"cache-control: no-cache^" ^
+  -b ^"CNZZDATA1273209267=484857893-1794884884-^%^7C1794884884; passport=https://www.ttcdw.cn/p/passport; acw_tc=0898640617971525489877877e6cffad6d4dd71472b71284f225b071aecdbb; u-lastLoginTime=1797154086987; u-activeState=1; u-mobileState=2; u-mobile=15079999513; u-preLoginTime=1797153817338; u-token=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-token-legacy=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-id=1056740882255810560; u-account=jx_3536000056000022406; ufo-urn=anhfMzUzNjAwMDA1NjAwMDAyMjQwNg==; ufo-un=6LCi54ix5aif; ufo-id=1056740882255810560; u-name=jx_3536000056000022406; ufo-nk=6LCi54ix5aif^" ^
+  -H ^"pragma: no-cache^" ^
+  -H ^"priority: u=1, i^" ^
+  -H ^"referer: https://www.ttcdw.cn/p/uc/myClassroom/1135037506901745664/center/1135037696369778688?orgId=1048741401845014528^" ^
+  -H ^"sec-ch-ua: ^\^"Microsoft Edge^\^";v=^\^"159^\^", ^\^"Not/A^)Brand^\^";v=^\^"8^\^", ^\^"Chromium^\^";v=^\^"159^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^" ^
+  -H ^"sec-fetch-dest: empty^" ^
+  -H ^"sec-fetch-mode: cors^" ^
+  -H ^"sec-fetch-site: same-origin^" ^
+  -H ^"user-agent: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0^" &
+curl --url ^"https://www.ttcdw.cn/p/uc/services/org/mem/jx/optional/course/selected?courseId=1051693894918434816^" ^
+  -H ^"accept: */*^" ^
+  -H ^"accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6^" ^
+  -H ^"cache-control: no-cache^" ^
+  -b ^"CNZZDATA1273209267=484857893-1794884884-^%^7C1794884884; passport=https://www.ttcdw.cn/p/passport; acw_tc=0898640617971525489877877e6cffad6d4dd71472b71284f225b071aecdbb; u-lastLoginTime=1797154086987; u-activeState=1; u-mobileState=2; u-mobile=15079999513; u-preLoginTime=1797153817338; u-token=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-token-legacy=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-id=1056740882255810560; u-account=jx_3536000056000022406; ufo-urn=anhfMzUzNjAwMDA1NjAwMDAyMjQwNg==; ufo-un=6LCi54ix5aif; ufo-id=1056740882255810560; u-name=jx_3536000056000022406; ufo-nk=6LCi54ix5aif^" ^
+  -H ^"pragma: no-cache^" ^
+  -H ^"priority: u=1, i^" ^
+  -H ^"referer: https://www.ttcdw.cn/p/uc/myClassroom/1135037506901745664/center/1135037696369778688?orgId=1048741401845014528^" ^
+  -H ^"sec-ch-ua: ^\^"Microsoft Edge^\^";v=^\^"159^\^", ^\^"Not/A^)Brand^\^";v=^\^"8^\^", ^\^"Chromium^\^";v=^\^"159^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^" ^
+  -H ^"sec-fetch-dest: empty^" ^
+  -H ^"sec-fetch-mode: cors^" ^
+  -H ^"sec-fetch-site: same-origin^" ^
+  -H ^"user-agent: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0^" &
+curl --url ^"https://www.ttcdw.cn/p/uc/services/org/mem/jx/optional/course/selected?courseId=1074215599182299136^" ^
+  -H ^"accept: */*^" ^
+  -H ^"accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6^" ^
+  -H ^"cache-control: no-cache^" ^
+  -b ^"CNZZDATA1273209267=484857893-1794884884-^%^7C1794884884; passport=https://www.ttcdw.cn/p/passport; acw_tc=0898640617971525489877877e6cffad6d4dd71472b71284f225b071aecdbb; u-lastLoginTime=1797154086987; u-activeState=1; u-mobileState=2; u-mobile=15079999513; u-preLoginTime=1797153817338; u-token=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-token-legacy=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-id=1056740882255810560; u-account=jx_3536000056000022406; ufo-urn=anhfMzUzNjAwMDA1NjAwMDAyMjQwNg==; ufo-un=6LCi54ix5aif; ufo-id=1056740882255810560; u-name=jx_3536000056000022406; ufo-nk=6LCi54ix5aif^" ^
+  -H ^"pragma: no-cache^" ^
+  -H ^"priority: u=1, i^" ^
+  -H ^"referer: https://www.ttcdw.cn/p/uc/myClassroom/1135037506901745664/center/1135037696369778688?orgId=1048741401845014528^" ^
+  -H ^"sec-ch-ua: ^\^"Microsoft Edge^\^";v=^\^"159^\^", ^\^"Not/A^)Brand^\^";v=^\^"8^\^", ^\^"Chromium^\^";v=^\^"159^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^" ^
+  -H ^"sec-fetch-dest: empty^" ^
+  -H ^"sec-fetch-mode: cors^" ^
+  -H ^"sec-fetch-site: same-origin^" ^
+  -H ^"user-agent: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0^" &
+curl --url ^"https://www.ttcdw.cn/p/uc/services/org/mem/jx/optional/course/selected?courseId=1074812554392485888^" ^
+  -H ^"accept: */*^" ^
+  -H ^"accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6^" ^
+  -H ^"cache-control: no-cache^" ^
+  -b ^"CNZZDATA1273209267=484857893-1794884884-^%^7C1794884884; passport=https://www.ttcdw.cn/p/passport; acw_tc=0898640617971525489877877e6cffad6d4dd71472b71284f225b071aecdbb; u-lastLoginTime=1797154086987; u-activeState=1; u-mobileState=2; u-mobile=15079999513; u-preLoginTime=1797153817338; u-token=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-token-legacy=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-id=1056740882255810560; u-account=jx_3536000056000022406; ufo-urn=anhfMzUzNjAwMDA1NjAwMDAyMjQwNg==; ufo-un=6LCi54ix5aif; ufo-id=1056740882255810560; u-name=jx_3536000056000022406; ufo-nk=6LCi54ix5aif^" ^
+  -H ^"pragma: no-cache^" ^
+  -H ^"priority: u=1, i^" ^
+  -H ^"referer: https://www.ttcdw.cn/p/uc/myClassroom/1135037506901745664/center/1135037696369778688?orgId=1048741401845014528^" ^
+  -H ^"sec-ch-ua: ^\^"Microsoft Edge^\^";v=^\^"159^\^", ^\^"Not/A^)Brand^\^";v=^\^"8^\^", ^\^"Chromium^\^";v=^\^"159^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^" ^
+  -H ^"sec-fetch-dest: empty^" ^
+  -H ^"sec-fetch-mode: cors^" ^
+  -H ^"sec-fetch-site: same-origin^" ^
+  -H ^"user-agent: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0^" &
+curl --url ^"https://www.ttcdw.cn/p/uc/services/org/mem/jx/optional/course/selected?courseId=1051693322521767936^" ^
+  -H ^"accept: */*^" ^
+  -H ^"accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6^" ^
+  -H ^"cache-control: no-cache^" ^
+  -b ^"CNZZDATA1273209267=484857893-1794884884-^%^7C1794884884; passport=https://www.ttcdw.cn/p/passport; acw_tc=0898640617971525489877877e6cffad6d4dd71472b71284f225b071aecdbb; u-lastLoginTime=1797154086987; u-activeState=1; u-mobileState=2; u-mobile=15079999513; u-preLoginTime=1797153817338; u-token=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-token-legacy=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-id=1056740882255810560; u-account=jx_3536000056000022406; ufo-urn=anhfMzUzNjAwMDA1NjAwMDAyMjQwNg==; ufo-un=6LCi54ix5aif; ufo-id=1056740882255810560; u-name=jx_3536000056000022406; ufo-nk=6LCi54ix5aif^" ^
+  -H ^"pragma: no-cache^" ^
+  -H ^"priority: u=1, i^" ^
+  -H ^"referer: https://www.ttcdw.cn/p/uc/myClassroom/1135037506901745664/center/1135037696369778688?orgId=1048741401845014528^" ^
+  -H ^"sec-ch-ua: ^\^"Microsoft Edge^\^";v=^\^"159^\^", ^\^"Not/A^)Brand^\^";v=^\^"8^\^", ^\^"Chromium^\^";v=^\^"159^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^" ^
+  -H ^"sec-fetch-dest: empty^" ^
+  -H ^"sec-fetch-mode: cors^" ^
+  -H ^"sec-fetch-site: same-origin^" ^
+  -H ^"user-agent: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0^" &
+curl --url ^"https://www.ttcdw.cn/p/uc/services/org/mem/optional/course/list?pageSize=8^&pageNum=6^&itemId=1188277400846123008^&segmentId=1188277400648990720^&projectId=1135037506901745664^" ^
+  -H ^"accept: */*^" ^
+  -H ^"accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6^" ^
+  -H ^"cache-control: no-cache^" ^
+  -b ^"CNZZDATA1273209267=484857893-1794884884-^%^7C1794884884; passport=https://www.ttcdw.cn/p/passport; acw_tc=0898640617971525489877877e6cffad6d4dd71472b71284f225b071aecdbb; u-lastLoginTime=1797154086987; u-activeState=1; u-mobileState=2; u-mobile=15079999513; u-preLoginTime=1797153817338; u-token=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-token-legacy=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-id=1056740882255810560; u-account=jx_3536000056000022406; ufo-urn=anhfMzUzNjAwMDA1NjAwMDAyMjQwNg==; ufo-un=6LCi54ix5aif; ufo-id=1056740882255810560; u-name=jx_3536000056000022406; ufo-nk=6LCi54ix5aif^" ^
+  -H ^"pragma: no-cache^" ^
+  -H ^"priority: u=1, i^" ^
+  -H ^"referer: https://www.ttcdw.cn/p/uc/myClassroom/1135037506901745664/center/1135037696369778688?orgId=1048741401845014528^" ^
+  -H ^"sec-ch-ua: ^\^"Microsoft Edge^\^";v=^\^"159^\^", ^\^"Not/A^)Brand^\^";v=^\^"8^\^", ^\^"Chromium^\^";v=^\^"159^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^" ^
+  -H ^"sec-fetch-dest: empty^" ^
+  -H ^"sec-fetch-mode: cors^" ^
+  -H ^"sec-fetch-site: same-origin^" ^
+  -H ^"user-agent: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0^" &
+curl --url ^"https://stugp2014.enetedu.com/uploadFile/2/201511110350125787/3080915b1af344e293906cf51195ff5c.jpg^" ^
+  -H ^"accept: image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8^" ^
+  -H ^"accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6^" ^
+  -H ^"cache-control: no-cache^" ^
+  -H ^"pragma: no-cache^" ^
+  -H ^"priority: i^" ^
+  -H ^"referer: https://www.ttcdw.cn/^" ^
+  -H ^"sec-ch-ua: ^\^"Microsoft Edge^\^";v=^\^"159^\^", ^\^"Not/A^)Brand^\^";v=^\^"8^\^", ^\^"Chromium^\^";v=^\^"159^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^" ^
+  -H ^"sec-fetch-dest: image^" ^
+  -H ^"sec-fetch-mode: no-cors^" ^
+  -H ^"sec-fetch-site: cross-site^" ^
+  -H ^"sec-fetch-storage-access: active^" ^
+  -H ^"user-agent: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0^" &
+curl --url ^"https://dckj-ks3.dccloud.com.cn/ltedu3/2023-04-03/e41bccbe-898a-422e-9335-6cb809ea7819.jpg^" ^
+  -H ^"accept: image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8^" ^
+  -H ^"accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6^" ^
+  -H ^"cache-control: no-cache^" ^
+  -H ^"pragma: no-cache^" ^
+  -H ^"priority: u=1, i^" ^
+  -H ^"referer: https://www.ttcdw.cn/^" ^
+  -H ^"sec-ch-ua: ^\^"Microsoft Edge^\^";v=^\^"159^\^", ^\^"Not/A^)Brand^\^";v=^\^"8^\^", ^\^"Chromium^\^";v=^\^"159^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^" ^
+  -H ^"sec-fetch-dest: image^" ^
+  -H ^"sec-fetch-mode: no-cors^" ^
+  -H ^"sec-fetch-site: cross-site^" ^
+  -H ^"sec-fetch-storage-access: active^" ^
+  -H ^"user-agent: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0^" &
+curl --url ^"https://stugp2014.enetedu.com/uploadFile/2/201601220909346634/42c78f7f6bcb445f9ebb6fed5186941e.jpg^" ^
+  -H ^"accept: image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8^" ^
+  -H ^"accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6^" ^
+  -H ^"cache-control: no-cache^" ^
+  -H ^"pragma: no-cache^" ^
+  -H ^"priority: i^" ^
+  -H ^"referer: https://www.ttcdw.cn/^" ^
+  -H ^"sec-ch-ua: ^\^"Microsoft Edge^\^";v=^\^"159^\^", ^\^"Not/A^)Brand^\^";v=^\^"8^\^", ^\^"Chromium^\^";v=^\^"159^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^" ^
+  -H ^"sec-fetch-dest: image^" ^
+  -H ^"sec-fetch-mode: no-cors^" ^
+  -H ^"sec-fetch-site: cross-site^" ^
+  -H ^"sec-fetch-storage-access: active^" ^
+  -H ^"user-agent: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0^" &
+curl --url ^"https://www.ttcdw.cn/p/uc/services/org/mem/jx/optional/course/selected?courseId=1074212320935264256^" ^
+  -H ^"accept: */*^" ^
+  -H ^"accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6^" ^
+  -H ^"cache-control: no-cache^" ^
+  -b ^"CNZZDATA1273209267=484857893-1794884884-^%^7C1794884884; passport=https://www.ttcdw.cn/p/passport; acw_tc=0898640617971525489877877e6cffad6d4dd71472b71284f225b071aecdbb; u-lastLoginTime=1797154086987; u-activeState=1; u-mobileState=2; u-mobile=15079999513; u-preLoginTime=1797153817338; u-token=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-token-legacy=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-id=1056740882255810560; u-account=jx_3536000056000022406; ufo-urn=anhfMzUzNjAwMDA1NjAwMDAyMjQwNg==; ufo-un=6LCi54ix5aif; ufo-id=1056740882255810560; u-name=jx_3536000056000022406; ufo-nk=6LCi54ix5aif^" ^
+  -H ^"pragma: no-cache^" ^
+  -H ^"priority: u=1, i^" ^
+  -H ^"referer: https://www.ttcdw.cn/p/uc/myClassroom/1135037506901745664/center/1135037696369778688?orgId=1048741401845014528^" ^
+  -H ^"sec-ch-ua: ^\^"Microsoft Edge^\^";v=^\^"159^\^", ^\^"Not/A^)Brand^\^";v=^\^"8^\^", ^\^"Chromium^\^";v=^\^"159^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^" ^
+  -H ^"sec-fetch-dest: empty^" ^
+  -H ^"sec-fetch-mode: cors^" ^
+  -H ^"sec-fetch-site: same-origin^" ^
+  -H ^"user-agent: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0^" &
+curl --url ^"https://www.ttcdw.cn/p/uc/services/org/mem/jx/optional/course/selected?courseId=1142300903641632768^" ^
+  -H ^"accept: */*^" ^
+  -H ^"accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6^" ^
+  -H ^"cache-control: no-cache^" ^
+  -b ^"CNZZDATA1273209267=484857893-1794884884-^%^7C1794884884; passport=https://www.ttcdw.cn/p/passport; acw_tc=0898640617971525489877877e6cffad6d4dd71472b71284f225b071aecdbb; u-lastLoginTime=1797154086987; u-activeState=1; u-mobileState=2; u-mobile=15079999513; u-preLoginTime=1797153817338; u-token=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-token-legacy=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-id=1056740882255810560; u-account=jx_3536000056000022406; ufo-urn=anhfMzUzNjAwMDA1NjAwMDAyMjQwNg==; ufo-un=6LCi54ix5aif; ufo-id=1056740882255810560; u-name=jx_3536000056000022406; ufo-nk=6LCi54ix5aif^" ^
+  -H ^"pragma: no-cache^" ^
+  -H ^"priority: u=1, i^" ^
+  -H ^"referer: https://www.ttcdw.cn/p/uc/myClassroom/1135037506901745664/center/1135037696369778688?orgId=1048741401845014528^" ^
+  -H ^"sec-ch-ua: ^\^"Microsoft Edge^\^";v=^\^"159^\^", ^\^"Not/A^)Brand^\^";v=^\^"8^\^", ^\^"Chromium^\^";v=^\^"159^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^" ^
+  -H ^"sec-fetch-dest: empty^" ^
+  -H ^"sec-fetch-mode: cors^" ^
+  -H ^"sec-fetch-site: same-origin^" ^
+  -H ^"user-agent: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0^" &
+curl --url ^"https://www.ttcdw.cn/p/uc/services/org/mem/jx/optional/course/selected?courseId=1077798084061126656^" ^
+  -H ^"accept: */*^" ^
+  -H ^"accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6^" ^
+  -H ^"cache-control: no-cache^" ^
+  -b ^"CNZZDATA1273209267=484857893-1794884884-^%^7C1794884884; passport=https://www.ttcdw.cn/p/passport; acw_tc=0898640617971525489877877e6cffad6d4dd71472b71284f225b071aecdbb; u-lastLoginTime=1797154086987; u-activeState=1; u-mobileState=2; u-mobile=15079999513; u-preLoginTime=1797153817338; u-token=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-token-legacy=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-id=1056740882255810560; u-account=jx_3536000056000022406; ufo-urn=anhfMzUzNjAwMDA1NjAwMDAyMjQwNg==; ufo-un=6LCi54ix5aif; ufo-id=1056740882255810560; u-name=jx_3536000056000022406; ufo-nk=6LCi54ix5aif^" ^
+  -H ^"pragma: no-cache^" ^
+  -H ^"priority: u=1, i^" ^
+  -H ^"referer: https://www.ttcdw.cn/p/uc/myClassroom/1135037506901745664/center/1135037696369778688?orgId=1048741401845014528^" ^
+  -H ^"sec-ch-ua: ^\^"Microsoft Edge^\^";v=^\^"159^\^", ^\^"Not/A^)Brand^\^";v=^\^"8^\^", ^\^"Chromium^\^";v=^\^"159^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^" ^
+  -H ^"sec-fetch-dest: empty^" ^
+  -H ^"sec-fetch-mode: cors^" ^
+  -H ^"sec-fetch-site: same-origin^" ^
+  -H ^"user-agent: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0^" &
+curl --url ^"https://www.ttcdw.cn/p/uc/services/org/mem/jx/optional/course/selected?courseId=1051692865103556608^" ^
+  -H ^"accept: */*^" ^
+  -H ^"accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6^" ^
+  -H ^"cache-control: no-cache^" ^
+  -b ^"CNZZDATA1273209267=484857893-1794884884-^%^7C1794884884; passport=https://www.ttcdw.cn/p/passport; acw_tc=0898640617971525489877877e6cffad6d4dd71472b71284f225b071aecdbb; u-lastLoginTime=1797154086987; u-activeState=1; u-mobileState=2; u-mobile=15079999513; u-preLoginTime=1797153817338; u-token=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-token-legacy=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-id=1056740882255810560; u-account=jx_3536000056000022406; ufo-urn=anhfMzUzNjAwMDA1NjAwMDAyMjQwNg==; ufo-un=6LCi54ix5aif; ufo-id=1056740882255810560; u-name=jx_3536000056000022406; ufo-nk=6LCi54ix5aif^" ^
+  -H ^"pragma: no-cache^" ^
+  -H ^"priority: u=1, i^" ^
+  -H ^"referer: https://www.ttcdw.cn/p/uc/myClassroom/1135037506901745664/center/1135037696369778688?orgId=1048741401845014528^" ^
+  -H ^"sec-ch-ua: ^\^"Microsoft Edge^\^";v=^\^"159^\^", ^\^"Not/A^)Brand^\^";v=^\^"8^\^", ^\^"Chromium^\^";v=^\^"159^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^" ^
+  -H ^"sec-fetch-dest: empty^" ^
+  -H ^"sec-fetch-mode: cors^" ^
+  -H ^"sec-fetch-site: same-origin^" ^
+  -H ^"user-agent: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0^" &
+curl --url ^"https://www.ttcdw.cn/p/uc/services/org/mem/jx/optional/course/selected?courseId=1051693280150908928^" ^
+  -H ^"accept: */*^" ^
+  -H ^"accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6^" ^
+  -H ^"cache-control: no-cache^" ^
+  -b ^"CNZZDATA1273209267=484857893-1794884884-^%^7C1794884884; passport=https://www.ttcdw.cn/p/passport; acw_tc=0898640617971525489877877e6cffad6d4dd71472b71284f225b071aecdbb; u-lastLoginTime=1797154086987; u-activeState=1; u-mobileState=2; u-mobile=15079999513; u-preLoginTime=1797153817338; u-token=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-token-legacy=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-id=1056740882255810560; u-account=jx_3536000056000022406; ufo-urn=anhfMzUzNjAwMDA1NjAwMDAyMjQwNg==; ufo-un=6LCi54ix5aif; ufo-id=1056740882255810560; u-name=jx_3536000056000022406; ufo-nk=6LCi54ix5aif^" ^
+  -H ^"pragma: no-cache^" ^
+  -H ^"priority: u=1, i^" ^
+  -H ^"referer: https://www.ttcdw.cn/p/uc/myClassroom/1135037506901745664/center/1135037696369778688?orgId=1048741401845014528^" ^
+  -H ^"sec-ch-ua: ^\^"Microsoft Edge^\^";v=^\^"159^\^", ^\^"Not/A^)Brand^\^";v=^\^"8^\^", ^\^"Chromium^\^";v=^\^"159^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^" ^
+  -H ^"sec-fetch-dest: empty^" ^
+  -H ^"sec-fetch-mode: cors^" ^
+  -H ^"sec-fetch-site: same-origin^" ^
+  -H ^"user-agent: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0^" &
+curl --url ^"https://www.ttcdw.cn/p/uc/services/org/mem/jx/optional/course/selected?courseId=1051694072752730112^" ^
+  -H ^"accept: */*^" ^
+  -H ^"accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6^" ^
+  -H ^"cache-control: no-cache^" ^
+  -b ^"CNZZDATA1273209267=484857893-1794884884-^%^7C1794884884; passport=https://www.ttcdw.cn/p/passport; acw_tc=0898640617971525489877877e6cffad6d4dd71472b71284f225b071aecdbb; u-lastLoginTime=1797154086987; u-activeState=1; u-mobileState=2; u-mobile=15079999513; u-preLoginTime=1797153817338; u-token=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-token-legacy=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-id=1056740882255810560; u-account=jx_3536000056000022406; ufo-urn=anhfMzUzNjAwMDA1NjAwMDAyMjQwNg==; ufo-un=6LCi54ix5aif; ufo-id=1056740882255810560; u-name=jx_3536000056000022406; ufo-nk=6LCi54ix5aif^" ^
+  -H ^"pragma: no-cache^" ^
+  -H ^"priority: u=1, i^" ^
+  -H ^"referer: https://www.ttcdw.cn/p/uc/myClassroom/1135037506901745664/center/1135037696369778688?orgId=1048741401845014528^" ^
+  -H ^"sec-ch-ua: ^\^"Microsoft Edge^\^";v=^\^"159^\^", ^\^"Not/A^)Brand^\^";v=^\^"8^\^", ^\^"Chromium^\^";v=^\^"159^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^" ^
+  -H ^"sec-fetch-dest: empty^" ^
+  -H ^"sec-fetch-mode: cors^" ^
+  -H ^"sec-fetch-site: same-origin^" ^
+  -H ^"user-agent: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0^" &
+curl --url ^"https://www.ttcdw.cn/p/uc/services/org/mem/jx/optional/course/selected?courseId=1051694672072634368^" ^
+  -H ^"accept: */*^" ^
+  -H ^"accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6^" ^
+  -H ^"cache-control: no-cache^" ^
+  -b ^"CNZZDATA1273209267=484857893-1794884884-^%^7C1794884884; passport=https://www.ttcdw.cn/p/passport; acw_tc=0898640617971525489877877e6cffad6d4dd71472b71284f225b071aecdbb; u-lastLoginTime=1797154086987; u-activeState=1; u-mobileState=2; u-mobile=15079999513; u-preLoginTime=1797153817338; u-token=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-token-legacy=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-id=1056740882255810560; u-account=jx_3536000056000022406; ufo-urn=anhfMzUzNjAwMDA1NjAwMDAyMjQwNg==; ufo-un=6LCi54ix5aif; ufo-id=1056740882255810560; u-name=jx_3536000056000022406; ufo-nk=6LCi54ix5aif^" ^
+  -H ^"pragma: no-cache^" ^
+  -H ^"priority: u=1, i^" ^
+  -H ^"referer: https://www.ttcdw.cn/p/uc/myClassroom/1135037506901745664/center/1135037696369778688?orgId=1048741401845014528^" ^
+  -H ^"sec-ch-ua: ^\^"Microsoft Edge^\^";v=^\^"159^\^", ^\^"Not/A^)Brand^\^";v=^\^"8^\^", ^\^"Chromium^\^";v=^\^"159^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^" ^
+  -H ^"sec-fetch-dest: empty^" ^
+  -H ^"sec-fetch-mode: cors^" ^
+  -H ^"sec-fetch-site: same-origin^" ^
+  -H ^"user-agent: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0^" &
+curl --url ^"https://www.ttcdw.cn/p/uc/services/org/mem/optional/course/list?pageSize=8^&pageNum=8^&itemId=1188277400846123008^&segmentId=1188277400648990720^&projectId=1135037506901745664^" ^
+  -H ^"accept: */*^" ^
+  -H ^"accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6^" ^
+  -H ^"cache-control: no-cache^" ^
+  -b ^"CNZZDATA1273209267=484857893-1794884884-^%^7C1794884884; passport=https://www.ttcdw.cn/p/passport; acw_tc=0898640617971525489877877e6cffad6d4dd71472b71284f225b071aecdbb; u-lastLoginTime=1797154086987; u-activeState=1; u-mobileState=2; u-mobile=15079999513; u-preLoginTime=1797153817338; u-token=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-token-legacy=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-id=1056740882255810560; u-account=jx_3536000056000022406; ufo-urn=anhfMzUzNjAwMDA1NjAwMDAyMjQwNg==; ufo-un=6LCi54ix5aif; ufo-id=1056740882255810560; u-name=jx_3536000056000022406; ufo-nk=6LCi54ix5aif^" ^
+  -H ^"pragma: no-cache^" ^
+  -H ^"priority: u=1, i^" ^
+  -H ^"referer: https://www.ttcdw.cn/p/uc/myClassroom/1135037506901745664/center/1135037696369778688?orgId=1048741401845014528^" ^
+  -H ^"sec-ch-ua: ^\^"Microsoft Edge^\^";v=^\^"159^\^", ^\^"Not/A^)Brand^\^";v=^\^"8^\^", ^\^"Chromium^\^";v=^\^"159^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^" ^
+  -H ^"sec-fetch-dest: empty^" ^
+  -H ^"sec-fetch-mode: cors^" ^
+  -H ^"sec-fetch-site: same-origin^" ^
+  -H ^"user-agent: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0^" &
+curl --url ^"https://stugp2014.enetedu.com/uploadFile/29/202310/f5dd7e405b244f93b053632f9b1e6f2dSmall_0_524f8644c09449eda199f2d7f7e5e26e.jpg^" ^
+  -H ^"accept: image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8^" ^
+  -H ^"accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6^" ^
+  -H ^"cache-control: no-cache^" ^
+  -H ^"pragma: no-cache^" ^
+  -H ^"priority: i^" ^
+  -H ^"referer: https://www.ttcdw.cn/^" ^
+  -H ^"sec-ch-ua: ^\^"Microsoft Edge^\^";v=^\^"159^\^", ^\^"Not/A^)Brand^\^";v=^\^"8^\^", ^\^"Chromium^\^";v=^\^"159^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^" ^
+  -H ^"sec-fetch-dest: image^" ^
+  -H ^"sec-fetch-mode: no-cors^" ^
+  -H ^"sec-fetch-site: cross-site^" ^
+  -H ^"sec-fetch-storage-access: active^" ^
+  -H ^"user-agent: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0^" &
+curl --url ^"https://dckj-ks3.dccloud.com.cn/ltedu3/2023-04-01/ef68cd38-f2e2-427b-b84e-a68eb8ee119a.jpg^" ^
+  -H ^"accept: image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8^" ^
+  -H ^"accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6^" ^
+  -H ^"cache-control: no-cache^" ^
+  -H ^"pragma: no-cache^" ^
+  -H ^"priority: i^" ^
+  -H ^"referer: https://www.ttcdw.cn/^" ^
+  -H ^"sec-ch-ua: ^\^"Microsoft Edge^\^";v=^\^"159^\^", ^\^"Not/A^)Brand^\^";v=^\^"8^\^", ^\^"Chromium^\^";v=^\^"159^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^" ^
+  -H ^"sec-fetch-dest: image^" ^
+  -H ^"sec-fetch-mode: no-cors^" ^
+  -H ^"sec-fetch-site: cross-site^" ^
+  -H ^"sec-fetch-storage-access: active^" ^
+  -H ^"user-agent: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0^" &
+curl --url ^"https://stugp2014.enetedu.com/uploadFile/2/201510190139244347/66ee7ab5282d4ee683831084eb940d19.jpg^" ^
+  -H ^"accept: image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8^" ^
+  -H ^"accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6^" ^
+  -H ^"cache-control: no-cache^" ^
+  -H ^"pragma: no-cache^" ^
+  -H ^"priority: i^" ^
+  -H ^"referer: https://www.ttcdw.cn/^" ^
+  -H ^"sec-ch-ua: ^\^"Microsoft Edge^\^";v=^\^"159^\^", ^\^"Not/A^)Brand^\^";v=^\^"8^\^", ^\^"Chromium^\^";v=^\^"159^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^" ^
+  -H ^"sec-fetch-dest: image^" ^
+  -H ^"sec-fetch-mode: no-cors^" ^
+  -H ^"sec-fetch-site: cross-site^" ^
+  -H ^"sec-fetch-storage-access: active^" ^
+  -H ^"user-agent: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0^" &
+curl --url ^"https://www.ttcdw.cn/p/uc/services/org/mem/jx/optional/course/selected?courseId=1066251289468628992^" ^
+  -H ^"accept: */*^" ^
+  -H ^"accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6^" ^
+  -H ^"cache-control: no-cache^" ^
+  -b ^"CNZZDATA1273209267=484857893-1794884884-^%^7C1794884884; passport=https://www.ttcdw.cn/p/passport; acw_tc=0898640617971525489877877e6cffad6d4dd71472b71284f225b071aecdbb; u-lastLoginTime=1797154086987; u-activeState=1; u-mobileState=2; u-mobile=15079999513; u-preLoginTime=1797153817338; u-token=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-token-legacy=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-id=1056740882255810560; u-account=jx_3536000056000022406; ufo-urn=anhfMzUzNjAwMDA1NjAwMDAyMjQwNg==; ufo-un=6LCi54ix5aif; ufo-id=1056740882255810560; u-name=jx_3536000056000022406; ufo-nk=6LCi54ix5aif^" ^
+  -H ^"pragma: no-cache^" ^
+  -H ^"priority: u=1, i^" ^
+  -H ^"referer: https://www.ttcdw.cn/p/uc/myClassroom/1135037506901745664/center/1135037696369778688?orgId=1048741401845014528^" ^
+  -H ^"sec-ch-ua: ^\^"Microsoft Edge^\^";v=^\^"159^\^", ^\^"Not/A^)Brand^\^";v=^\^"8^\^", ^\^"Chromium^\^";v=^\^"159^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^" ^
+  -H ^"sec-fetch-dest: empty^" ^
+  -H ^"sec-fetch-mode: cors^" ^
+  -H ^"sec-fetch-site: same-origin^" ^
+  -H ^"user-agent: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0^" &
+curl --url ^"https://www.ttcdw.cn/p/uc/services/org/mem/jx/optional/course/selected?courseId=1142297671183532032^" ^
+  -H ^"accept: */*^" ^
+  -H ^"accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6^" ^
+  -H ^"cache-control: no-cache^" ^
+  -b ^"CNZZDATA1273209267=484857893-1794884884-^%^7C1794884884; passport=https://www.ttcdw.cn/p/passport; acw_tc=0898640617971525489877877e6cffad6d4dd71472b71284f225b071aecdbb; u-lastLoginTime=1797154086987; u-activeState=1; u-mobileState=2; u-mobile=15079999513; u-preLoginTime=1797153817338; u-token=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-token-legacy=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-id=1056740882255810560; u-account=jx_3536000056000022406; ufo-urn=anhfMzUzNjAwMDA1NjAwMDAyMjQwNg==; ufo-un=6LCi54ix5aif; ufo-id=1056740882255810560; u-name=jx_3536000056000022406; ufo-nk=6LCi54ix5aif^" ^
+  -H ^"pragma: no-cache^" ^
+  -H ^"priority: u=1, i^" ^
+  -H ^"referer: https://www.ttcdw.cn/p/uc/myClassroom/1135037506901745664/center/1135037696369778688?orgId=1048741401845014528^" ^
+  -H ^"sec-ch-ua: ^\^"Microsoft Edge^\^";v=^\^"159^\^", ^\^"Not/A^)Brand^\^";v=^\^"8^\^", ^\^"Chromium^\^";v=^\^"159^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^" ^
+  -H ^"sec-fetch-dest: empty^" ^
+  -H ^"sec-fetch-mode: cors^" ^
+  -H ^"sec-fetch-site: same-origin^" ^
+  -H ^"user-agent: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0^" &
+curl --url ^"https://www.ttcdw.cn/p/uc/services/org/mem/jx/optional/course/selected?courseId=1142300438648508416^" ^
+  -H ^"accept: */*^" ^
+  -H ^"accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6^" ^
+  -H ^"cache-control: no-cache^" ^
+  -b ^"CNZZDATA1273209267=484857893-1794884884-^%^7C1794884884; passport=https://www.ttcdw.cn/p/passport; acw_tc=0898640617971525489877877e6cffad6d4dd71472b71284f225b071aecdbb; u-lastLoginTime=1797154086987; u-activeState=1; u-mobileState=2; u-mobile=15079999513; u-preLoginTime=1797153817338; u-token=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-token-legacy=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-id=1056740882255810560; u-account=jx_3536000056000022406; ufo-urn=anhfMzUzNjAwMDA1NjAwMDAyMjQwNg==; ufo-un=6LCi54ix5aif; ufo-id=1056740882255810560; u-name=jx_3536000056000022406; ufo-nk=6LCi54ix5aif^" ^
+  -H ^"pragma: no-cache^" ^
+  -H ^"priority: u=1, i^" ^
+  -H ^"referer: https://www.ttcdw.cn/p/uc/myClassroom/1135037506901745664/center/1135037696369778688?orgId=1048741401845014528^" ^
+  -H ^"sec-ch-ua: ^\^"Microsoft Edge^\^";v=^\^"159^\^", ^\^"Not/A^)Brand^\^";v=^\^"8^\^", ^\^"Chromium^\^";v=^\^"159^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^" ^
+  -H ^"sec-fetch-dest: empty^" ^
+  -H ^"sec-fetch-mode: cors^" ^
+  -H ^"sec-fetch-site: same-origin^" ^
+  -H ^"user-agent: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0^" &
+curl --url ^"https://www.ttcdw.cn/p/uc/services/org/mem/jx/optional/course/selected?courseId=1142297607752720384^" ^
+  -H ^"accept: */*^" ^
+  -H ^"accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6^" ^
+  -H ^"cache-control: no-cache^" ^
+  -b ^"CNZZDATA1273209267=484857893-1794884884-^%^7C1794884884; passport=https://www.ttcdw.cn/p/passport; acw_tc=0898640617971525489877877e6cffad6d4dd71472b71284f225b071aecdbb; u-lastLoginTime=1797154086987; u-activeState=1; u-mobileState=2; u-mobile=15079999513; u-preLoginTime=1797153817338; u-token=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-token-legacy=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-id=1056740882255810560; u-account=jx_3536000056000022406; ufo-urn=anhfMzUzNjAwMDA1NjAwMDAyMjQwNg==; ufo-un=6LCi54ix5aif; ufo-id=1056740882255810560; u-name=jx_3536000056000022406; ufo-nk=6LCi54ix5aif^" ^
+  -H ^"pragma: no-cache^" ^
+  -H ^"priority: u=1, i^" ^
+  -H ^"referer: https://www.ttcdw.cn/p/uc/myClassroom/1135037506901745664/center/1135037696369778688?orgId=1048741401845014528^" ^
+  -H ^"sec-ch-ua: ^\^"Microsoft Edge^\^";v=^\^"159^\^", ^\^"Not/A^)Brand^\^";v=^\^"8^\^", ^\^"Chromium^\^";v=^\^"159^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^" ^
+  -H ^"sec-fetch-dest: empty^" ^
+  -H ^"sec-fetch-mode: cors^" ^
+  -H ^"sec-fetch-site: same-origin^" ^
+  -H ^"user-agent: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0^" &
+curl --url ^"https://www.ttcdw.cn/p/uc/services/org/mem/optional/course/list?pageSize=8^&pageNum=9^&itemId=1188277400846123008^&segmentId=1188277400648990720^&projectId=1135037506901745664^" ^
+  -H ^"accept: */*^" ^
+  -H ^"accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6^" ^
+  -H ^"cache-control: no-cache^" ^
+  -b ^"CNZZDATA1273209267=484857893-1794884884-^%^7C1794884884; passport=https://www.ttcdw.cn/p/passport; acw_tc=0898640617971525489877877e6cffad6d4dd71472b71284f225b071aecdbb; u-lastLoginTime=1797154086987; u-activeState=1; u-mobileState=2; u-mobile=15079999513; u-preLoginTime=1797153817338; u-token=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-token-legacy=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-id=1056740882255810560; u-account=jx_3536000056000022406; ufo-urn=anhfMzUzNjAwMDA1NjAwMDAyMjQwNg==; ufo-un=6LCi54ix5aif; ufo-id=1056740882255810560; u-name=jx_3536000056000022406; ufo-nk=6LCi54ix5aif^" ^
+  -H ^"pragma: no-cache^" ^
+  -H ^"priority: u=1, i^" ^
+  -H ^"referer: https://www.ttcdw.cn/p/uc/myClassroom/1135037506901745664/center/1135037696369778688?orgId=1048741401845014528^" ^
+  -H ^"sec-ch-ua: ^\^"Microsoft Edge^\^";v=^\^"159^\^", ^\^"Not/A^)Brand^\^";v=^\^"8^\^", ^\^"Chromium^\^";v=^\^"159^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^" ^
+  -H ^"sec-fetch-dest: empty^" ^
+  -H ^"sec-fetch-mode: cors^" ^
+  -H ^"sec-fetch-site: same-origin^" ^
+  -H ^"user-agent: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0^" &
+curl --url ^"https://video2.yuteahcher.com/cbd4b3e50f6c4f8da40240b4e6c6fbbe/snapshots/a8584ab5fe364d1bad8b0486fd92b8aa-00005.jpg^" ^
+  -H ^"accept: image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8^" ^
+  -H ^"accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6^" ^
+  -H ^"cache-control: no-cache^" ^
+  -H ^"pragma: no-cache^" ^
+  -H ^"priority: u=1, i^" ^
+  -H ^"referer: https://www.ttcdw.cn/^" ^
+  -H ^"sec-ch-ua: ^\^"Microsoft Edge^\^";v=^\^"159^\^", ^\^"Not/A^)Brand^\^";v=^\^"8^\^", ^\^"Chromium^\^";v=^\^"159^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^" ^
+  -H ^"sec-fetch-dest: image^" ^
+  -H ^"sec-fetch-mode: no-cors^" ^
+  -H ^"sec-fetch-site: cross-site^" ^
+  -H ^"sec-fetch-storage-access: active^" ^
+  -H ^"user-agent: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0^" &
+curl --url ^"https://stugp2014.enetedu.com/uploadFile/2/201511261050403195/f15ada4171bc487fbeab3a128977ae6a.gif^" ^
+  -H ^"accept: image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8^" ^
+  -H ^"accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6^" ^
+  -H ^"cache-control: no-cache^" ^
+  -H ^"pragma: no-cache^" ^
+  -H ^"priority: i^" ^
+  -H ^"referer: https://www.ttcdw.cn/^" ^
+  -H ^"sec-ch-ua: ^\^"Microsoft Edge^\^";v=^\^"159^\^", ^\^"Not/A^)Brand^\^";v=^\^"8^\^", ^\^"Chromium^\^";v=^\^"159^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^" ^
+  -H ^"sec-fetch-dest: image^" ^
+  -H ^"sec-fetch-mode: no-cors^" ^
+  -H ^"sec-fetch-site: cross-site^" ^
+  -H ^"sec-fetch-storage-access: active^" ^
+  -H ^"user-agent: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0^" &
+curl --url ^"https://www.ttcdw.cn/p/uc/services/org/mem/jx/optional/course/selected?courseId=1051692822422319104^" ^
+  -H ^"accept: */*^" ^
+  -H ^"accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6^" ^
+  -H ^"cache-control: no-cache^" ^
+  -b ^"CNZZDATA1273209267=484857893-1794884884-^%^7C1794884884; passport=https://www.ttcdw.cn/p/passport; acw_tc=0898640617971525489877877e6cffad6d4dd71472b71284f225b071aecdbb; u-lastLoginTime=1797154086987; u-activeState=1; u-mobileState=2; u-mobile=15079999513; u-preLoginTime=1797153817338; u-token=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-token-legacy=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-id=1056740882255810560; u-account=jx_3536000056000022406; ufo-urn=anhfMzUzNjAwMDA1NjAwMDAyMjQwNg==; ufo-un=6LCi54ix5aif; ufo-id=1056740882255810560; u-name=jx_3536000056000022406; ufo-nk=6LCi54ix5aif^" ^
+  -H ^"pragma: no-cache^" ^
+  -H ^"priority: u=1, i^" ^
+  -H ^"referer: https://www.ttcdw.cn/p/uc/myClassroom/1135037506901745664/center/1135037696369778688?orgId=1048741401845014528^" ^
+  -H ^"sec-ch-ua: ^\^"Microsoft Edge^\^";v=^\^"159^\^", ^\^"Not/A^)Brand^\^";v=^\^"8^\^", ^\^"Chromium^\^";v=^\^"159^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^" ^
+  -H ^"sec-fetch-dest: empty^" ^
+  -H ^"sec-fetch-mode: cors^" ^
+  -H ^"sec-fetch-site: same-origin^" ^
+  -H ^"user-agent: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0^" &
+curl --url ^"https://www.ttcdw.cn/p/uc/services/org/mem/optional/course/list?pageSize=8^&pageNum=10^&itemId=1188277400846123008^&segmentId=1188277400648990720^&projectId=1135037506901745664^" ^
+  -H ^"accept: */*^" ^
+  -H ^"accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6^" ^
+  -H ^"cache-control: no-cache^" ^
+  -b ^"CNZZDATA1273209267=484857893-1794884884-^%^7C1794884884; passport=https://www.ttcdw.cn/p/passport; acw_tc=0898640617971525489877877e6cffad6d4dd71472b71284f225b071aecdbb; u-lastLoginTime=1797154086987; u-activeState=1; u-mobileState=2; u-mobile=15079999513; u-preLoginTime=1797153817338; u-token=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-token-legacy=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-id=1056740882255810560; u-account=jx_3536000056000022406; ufo-urn=anhfMzUzNjAwMDA1NjAwMDAyMjQwNg==; ufo-un=6LCi54ix5aif; ufo-id=1056740882255810560; u-name=jx_3536000056000022406; ufo-nk=6LCi54ix5aif^" ^
+  -H ^"pragma: no-cache^" ^
+  -H ^"priority: u=1, i^" ^
+  -H ^"referer: https://www.ttcdw.cn/p/uc/myClassroom/1135037506901745664/center/1135037696369778688?orgId=1048741401845014528^" ^
+  -H ^"sec-ch-ua: ^\^"Microsoft Edge^\^";v=^\^"159^\^", ^\^"Not/A^)Brand^\^";v=^\^"8^\^", ^\^"Chromium^\^";v=^\^"159^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^" ^
+  -H ^"sec-fetch-dest: empty^" ^
+  -H ^"sec-fetch-mode: cors^" ^
+  -H ^"sec-fetch-site: same-origin^" ^
+  -H ^"user-agent: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0^" &
+curl --url ^"https://stugp2014.enetedu.com/uploadFile/2/201509301119384806/48953df942eb4a8eaa488df556060487.jpg^" ^
+  -H ^"accept: image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8^" ^
+  -H ^"accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6^" ^
+  -H ^"cache-control: no-cache^" ^
+  -H ^"pragma: no-cache^" ^
+  -H ^"priority: u=1, i^" ^
+  -H ^"referer: https://www.ttcdw.cn/^" ^
+  -H ^"sec-ch-ua: ^\^"Microsoft Edge^\^";v=^\^"159^\^", ^\^"Not/A^)Brand^\^";v=^\^"8^\^", ^\^"Chromium^\^";v=^\^"159^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^" ^
+  -H ^"sec-fetch-dest: image^" ^
+  -H ^"sec-fetch-mode: no-cors^" ^
+  -H ^"sec-fetch-site: cross-site^" ^
+  -H ^"sec-fetch-storage-access: active^" ^
+  -H ^"user-agent: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0^" &
+curl --url ^"https://video2.yuteahcher.com/00132a10915f71ed82486723a78f0102/snapshots/5318773e9f204ebc98985b02a8026439-00005.jpg^" ^
+  -H ^"accept: image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8^" ^
+  -H ^"accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6^" ^
+  -H ^"cache-control: no-cache^" ^
+  -H ^"pragma: no-cache^" ^
+  -H ^"priority: u=1, i^" ^
+  -H ^"referer: https://www.ttcdw.cn/^" ^
+  -H ^"sec-ch-ua: ^\^"Microsoft Edge^\^";v=^\^"159^\^", ^\^"Not/A^)Brand^\^";v=^\^"8^\^", ^\^"Chromium^\^";v=^\^"159^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^" ^
+  -H ^"sec-fetch-dest: image^" ^
+  -H ^"sec-fetch-mode: no-cors^" ^
+  -H ^"sec-fetch-site: cross-site^" ^
+  -H ^"sec-fetch-storage-access: active^" ^
+  -H ^"user-agent: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0^" &
+curl --url ^"https://dckj-ks3.dccloud.com.cn/ltedu3/2023-04-12/5f19f068-617d-406e-aa39-612d346e9949.jpg^" ^
+  -H ^"accept: image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8^" ^
+  -H ^"accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6^" ^
+  -H ^"cache-control: no-cache^" ^
+  -H ^"pragma: no-cache^" ^
+  -H ^"priority: u=1, i^" ^
+  -H ^"referer: https://www.ttcdw.cn/^" ^
+  -H ^"sec-ch-ua: ^\^"Microsoft Edge^\^";v=^\^"159^\^", ^\^"Not/A^)Brand^\^";v=^\^"8^\^", ^\^"Chromium^\^";v=^\^"159^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^" ^
+  -H ^"sec-fetch-dest: image^" ^
+  -H ^"sec-fetch-mode: no-cors^" ^
+  -H ^"sec-fetch-site: cross-site^" ^
+  -H ^"sec-fetch-storage-access: active^" ^
+  -H ^"user-agent: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0^" &
+curl --url ^"https://www.ttcdw.cn/p/uc/services/org/mem/jx/optional/course/selected?courseId=1051693696532049920^" ^
+  -H ^"accept: */*^" ^
+  -H ^"accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6^" ^
+  -H ^"cache-control: no-cache^" ^
+  -b ^"CNZZDATA1273209267=484857893-1794884884-^%^7C1794884884; passport=https://www.ttcdw.cn/p/passport; acw_tc=0898640617971525489877877e6cffad6d4dd71472b71284f225b071aecdbb; u-lastLoginTime=1797154086987; u-activeState=1; u-mobileState=2; u-mobile=15079999513; u-preLoginTime=1797153817338; u-token=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-token-legacy=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-id=1056740882255810560; u-account=jx_3536000056000022406; ufo-urn=anhfMzUzNjAwMDA1NjAwMDAyMjQwNg==; ufo-un=6LCi54ix5aif; ufo-id=1056740882255810560; u-name=jx_3536000056000022406; ufo-nk=6LCi54ix5aif^" ^
+  -H ^"pragma: no-cache^" ^
+  -H ^"priority: u=1, i^" ^
+  -H ^"referer: https://www.ttcdw.cn/p/uc/myClassroom/1135037506901745664/center/1135037696369778688?orgId=1048741401845014528^" ^
+  -H ^"sec-ch-ua: ^\^"Microsoft Edge^\^";v=^\^"159^\^", ^\^"Not/A^)Brand^\^";v=^\^"8^\^", ^\^"Chromium^\^";v=^\^"159^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^" ^
+  -H ^"sec-fetch-dest: empty^" ^
+  -H ^"sec-fetch-mode: cors^" ^
+  -H ^"sec-fetch-site: same-origin^" ^
+  -H ^"user-agent: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0^" &
+curl --url ^"https://www.ttcdw.cn/p/uc/services/org/mem/optional/course/add^" ^
+  -H ^"accept: application/json, text/plain, */*^" ^
+  -H ^"accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6^" ^
+  -H ^"cache-control: no-cache^" ^
+  -H ^"content-type: application/x-www-form-urlencoded^" ^
+  -b ^"CNZZDATA1273209267=484857893-1794884884-^%^7C1794884884; passport=https://www.ttcdw.cn/p/passport; acw_tc=0898640617971525489877877e6cffad6d4dd71472b71284f225b071aecdbb; u-lastLoginTime=1797154086987; u-activeState=1; u-mobileState=2; u-mobile=15079999513; u-preLoginTime=1797153817338; u-token=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-token-legacy=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-id=1056740882255810560; u-account=jx_3536000056000022406; ufo-urn=anhfMzUzNjAwMDA1NjAwMDAyMjQwNg==; ufo-un=6LCi54ix5aif; ufo-id=1056740882255810560; u-name=jx_3536000056000022406; ufo-nk=6LCi54ix5aif^" ^
+  -H ^"origin: https://www.ttcdw.cn^" ^
+  -H ^"pragma: no-cache^" ^
+  -H ^"priority: u=1, i^" ^
+  -H ^"referer: https://www.ttcdw.cn/p/uc/myClassroom/1135037506901745664/center/1135037696369778688?orgId=1048741401845014528^" ^
+  -H ^"sec-ch-ua: ^\^"Microsoft Edge^\^";v=^\^"159^\^", ^\^"Not/A^)Brand^\^";v=^\^"8^\^", ^\^"Chromium^\^";v=^\^"159^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^" ^
+  -H ^"sec-fetch-dest: empty^" ^
+  -H ^"sec-fetch-mode: cors^" ^
+  -H ^"sec-fetch-site: same-origin^" ^
+  -H ^"user-agent: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0^" ^
+  --data-raw ^"projectId=1135037506901745664^&courseIds=1077798362019897344^%^2C1077798176367742976^%^2C1142300718082441216^%^2C1142297818177110016^%^2C1074817062373650432^%^2C1142297973659607040^%^2C1142297638225985536^%^2C1074569519577153536^%^2C1142300422697287680^%^2C1142298319527755776^%^2C1142302185051836416^%^2C1142301909570961408^%^2C1074454666572840960^%^2C1051694788129026048^%^2C1142297920035430400^%^2C1074212470204907520^%^2C1142302133700972544^%^2C1142300586841022464^%^2C1051693574200979456^%^2C1082188136917118976^%^2C1051693894918434816^%^2C1074215599182299136^%^2C1074812554392485888^%^2C1051693322521767936^%^2C1074212320935264256^%^2C1142300903641632768^%^2C1077798084061126656^%^2C1051692865103556608^%^2C1051693280150908928^%^2C1051694072752730112^%^2C1051694672072634368^%^2C1051693696532049920^&segmentId=1188277400648990720^&itemId=1188277400846123008^" &
+curl --url ^"https://www.ttcdw.cn/p/uc/services/member/project/memberCourse/optional/course/list?pageSize=10^&pageNum=1^&itemId=1188277400846123008^&segmentId=1188277400648990720^&projectId=1135037506901745664^&types=-1^" ^
+  -H ^"accept: */*^" ^
+  -H ^"accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6^" ^
+  -H ^"cache-control: no-cache^" ^
+  -b ^"CNZZDATA1273209267=484857893-1794884884-^%^7C1794884884; passport=https://www.ttcdw.cn/p/passport; acw_tc=0898640617971525489877877e6cffad6d4dd71472b71284f225b071aecdbb; u-lastLoginTime=1797154086987; u-activeState=1; u-mobileState=2; u-mobile=15079999513; u-preLoginTime=1797153817338; u-token=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-token-legacy=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-id=1056740882255810560; u-account=jx_3536000056000022406; ufo-urn=anhfMzUzNjAwMDA1NjAwMDAyMjQwNg==; ufo-un=6LCi54ix5aif; ufo-id=1056740882255810560; u-name=jx_3536000056000022406; ufo-nk=6LCi54ix5aif^" ^
+  -H ^"pragma: no-cache^" ^
+  -H ^"priority: u=1, i^" ^
+  -H ^"referer: https://www.ttcdw.cn/p/uc/myClassroom/1135037506901745664/center/1135037696369778688?orgId=1048741401845014528^" ^
+  -H ^"sec-ch-ua: ^\^"Microsoft Edge^\^";v=^\^"159^\^", ^\^"Not/A^)Brand^\^";v=^\^"8^\^", ^\^"Chromium^\^";v=^\^"159^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^" ^
+  -H ^"sec-fetch-dest: empty^" ^
+  -H ^"sec-fetch-mode: cors^" ^
+  -H ^"sec-fetch-site: same-origin^" ^
+  -H ^"user-agent: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0^" &
+curl --url ^"https://www.ttcdw.cn/p/uc/services/member/project/memberCourse/optional/category/list?projectId=1135037506901745664^&itemId=1188277400846123008^&segmentId=1188277400648990720^" ^
+  -H ^"accept: */*^" ^
+  -H ^"accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6^" ^
+  -H ^"cache-control: no-cache^" ^
+  -b ^"CNZZDATA1273209267=484857893-1794884884-^%^7C1794884884; passport=https://www.ttcdw.cn/p/passport; acw_tc=0898640617971525489877877e6cffad6d4dd71472b71284f225b071aecdbb; u-lastLoginTime=1797154086987; u-activeState=1; u-mobileState=2; u-mobile=15079999513; u-preLoginTime=1797153817338; u-token=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-token-legacy=eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJjYzQ0MTc3Yy01ZTYwLTQxODQtYThkNC1jYmQzMjJkNDVjYmQiLCJpYXQiOjE3OTcxNTQwODYsInN1YiI6IjEwNTY3NDA4ODIyNTU4MTA1NjAiLCJpc3MiOiJndW9yZW50IiwiYXR0ZXN0U3RhdGUiOjAsInNyYyI6IndlYiIsImFjdGl2ZVN0YXRlIjoxLCJtb2JpbGUiOiIxNTA3OTk5OTUxMyIsInBsYXRmb3JtSWQiOiIxMzE0NTg1NDk4MzMxMSIsImFjY291bnQiOiJqeF8zNTM2MDAwMDU2MDAwMDIyNDA2IiwiZXhwIjoxNzk3MTkwMDg2fQ.rKus92ePd3502Y0t3z-Vq27esoRVSMw1-k_u3YqDDGA; u-id=1056740882255810560; u-account=jx_3536000056000022406; ufo-urn=anhfMzUzNjAwMDA1NjAwMDAyMjQwNg==; ufo-un=6LCi54ix5aif; ufo-id=1056740882255810560; u-name=jx_3536000056000022406; ufo-nk=6LCi54ix5aif^" ^
+  -H ^"pragma: no-cache^" ^
+  -H ^"priority: u=1, i^" ^
+  -H ^"referer: https://www.ttcdw.cn/p/uc/myClassroom/1135037506901745664/center/1135037696369778688?orgId=1048741401845014528^" ^
+  -H ^"sec-ch-ua: ^\^"Microsoft Edge^\^";v=^\^"159^\^", ^\^"Not/A^)Brand^\^";v=^\^"8^\^", ^\^"Chromium^\^";v=^\^"159^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^" ^
+  -H ^"sec-fetch-dest: empty^" ^
+  -H ^"sec-fetch-mode: cors^" ^
+  -H ^"sec-fetch-site: same-origin^" ^
+  -H ^"user-agent: Mozilla/5.0 ^(Windows NT 10.0; Win64; x64^) AppleWebKit/537.36 ^(KHTML, like Gecko^) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0^"
