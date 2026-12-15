@@ -79,8 +79,11 @@ def sso_u_token(cfg):
     enc = encrypt_password(cfg["password"], cfg["sm4_key"], cfg["sm4_iv"])
     payload = {"key": "TIANAI_" + cid, "code": cid, "username": cfg["username"],
                "password": enc, "grantType": "PASSWORD"}
-    do(AUTH + "/api/sso/sso/doLogin",
-       data=json.dumps(payload, separators=(",", ":")).encode(), headers=h)
+    _, b = do(AUTH + "/api/sso/sso/doLogin",
+              data=json.dumps(payload, separators=(",", ":")).encode(), headers=h)
+    login_resp = json.loads(b)
+    if login_resp.get("code") != 200:
+        raise RuntimeError("登录失败: %s" % login_resp.get("msg", b.decode(errors="replace")))
 
     boundary = "----WBBoundarySSO"
     def field(n, v):
@@ -93,7 +96,10 @@ def sso_u_token(cfg):
           "Origin": AUTH, "Referer": AUTH + "/login",
           "X-Device-Fingerprint": cfg["device_fingerprint"], "X-XSRF-TOKEN": ""}
     _, b = do(AUTH + "/api/oauth/oauth2/getRedirectUri", data=body, headers=h2)
-    redirect_uri = json.loads(b)["redirect_uri"]
+    redirect_resp = json.loads(b)
+    redirect_uri = redirect_resp.get("redirect_uri")
+    if not redirect_uri:
+        raise RuntimeError("获取授权跳转失败: %s" % b.decode(errors="replace"))
 
     req = urllib.request.Request(redirect_uri, headers={"User-Agent": UA})
     try:
