@@ -2,3 +2,6 @@ __pycache__/
 *.py[cod]
 .workbuddy/
 curl/槽位？l.txt
+data/
+frontend/node_modules/
+curl/解决非项目学院+关闭tab.txt
